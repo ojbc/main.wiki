@@ -1,12 +1,12 @@
-**Add** ojb license comment to source files:
+To **Add** ojb license comment to source files:
 
 `mvn license:format`
 
-**Check** all files are licensed:
+To **Check** all files are licensed:
 
 `mvn license:check`
 
-**Remove** the ojb license from your project files:
+To **Remove** ojb license from source files:
 
 `mvn license:remove`
 
