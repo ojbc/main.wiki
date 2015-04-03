@@ -16,5 +16,9 @@ File types accounted for: java, xml, xslt, xsd, wsdl, xsl, xslt, vm, html, js
 
 Functionality provided by "maven license plugin" [http://code.mycila.com/license-maven-plugin/](http://code.mycila.com/license-maven-plugin/)
 
-The details of the license plugin can be seen in the ojb main root parent/aggregate pom:
-[https://github.com/ojbc/main/blob/master/pom.xml](https://github.com/ojbc/main/blob/master/pom.xml)
+The ojb main root pom configures the plugin:  [https://github.com/ojbc/main/blob/master/pom.xml](https://github.com/ojbc/main/blob/master/pom.xml)
+
+The official license comment is in the ojb build common project at:
+[https://github.com/ojbc/main/blob/master/shared/ojb-build-common/src/main/resources/ojb-license.txt](https://github.com/ojbc/main/blob/master/shared/ojb-build-common/src/main/resources/ojb-license.txt)
+
+
