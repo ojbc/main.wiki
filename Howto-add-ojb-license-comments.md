@@ -12,6 +12,8 @@ To **Remove** ojb license from source files:
 
 ***
 
+_Note the license operations will run from the directory where the command is executed.  Running the command in a higher up directory will apply to more files, which belong to child directories._
+
 File types accounted for: java, xml, xslt, xsd, wsdl, xsl, xslt, vm, html, js
 
 Functionality provided by "maven license plugin" [http://code.mycila.com/license-maven-plugin/](http://code.mycila.com/license-maven-plugin/)
