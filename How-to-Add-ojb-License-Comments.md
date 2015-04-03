@@ -1,14 +1,14 @@
 To **add** an ojb license comment to the top of your project files from the ojb-main root directory, run:
 
-`mvn license:format -Dlicense.header=shared/ojb-common/src/main/config/build/ojb-license.txt`
+`mvn license:format`
 
 To **check** the existence of the license in your files:
 
-`mvn license:check -Dlicense.header=shared/ojb-common/src/main/config/build/ojb-license.txt`
+`mvn license:check`
 
 To **remove** the ojb license from your project files:
 
-`mvn license:remove -Dlicense.header=shared/ojb-common/src/main/config/build/ojb-license.txt`
+`mvn license:remove`
 
 ***
 
