@@ -1,4 +1,4 @@
-To **add** an ojb license comment to the top of your project files from the ojb-main root directory, run:
+To **add** an ojb license comment to the top of your project files:
 
 `mvn license:format`
 
