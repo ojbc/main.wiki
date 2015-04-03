@@ -12,8 +12,9 @@ To **Remove** ojb license from source files:
 
 ***
 
-When committing a new file(or project) to ojb main - **please check the ci server "license checker" build project has passed with your new files:**  [https://ci.ojbc.org/jenkins/job/ojb-license_check/](https://ci.ojbc.org/jenkins/job/ojb-license_check/)
+File types accounted for: java, xml, xslt, xsd, wsdl, xsl, xslt, vm, html, js
 
+Functionality provided by "maven license plugin" [http://code.mycila.com/license-maven-plugin/](http://code.mycila.com/license-maven-plugin/)
 
 The details of the license plugin can be seen in the ojb main root parent/aggregate pom:
 [https://github.com/ojbc/main/blob/master/pom.xml](https://github.com/ojbc/main/blob/master/pom.xml)
