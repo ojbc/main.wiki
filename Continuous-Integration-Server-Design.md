@@ -22,6 +22,9 @@ jdk-6u45-linux-x64-rpm.bin was executed to install java
 * jenkins.war was deployed to tomcat.
 * A Jenkins Home environment variable was not set, so Jenkins uses home directory of the tomcat user(/opt/tomcat/temp)
 * Jenkins was configured to launch maven commands with 1GB max ram
+* Jenkins build projects were created for ojb repos.
+* The jenkins git plugin was installed into Jenkins so git could be used by ojb build projects
+* The jenkins email-ext plugin was installed, to allow custom rules for auto email triggers
 
 ### svn/git
 * yum package manager was used to install svn and git
