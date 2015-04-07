@@ -12,6 +12,11 @@ To **Remove** ojb license from source files:
 
 ***
 
+_Note the license plugin goal, license:check, is bound in the ojb plugin configuration to run with its default mvn phase "validate" - which allows the licenses to be checked automatically when running mvn install._
+
+To disable automatic license checking when running mvn install - you may set a license.skip property:
+`mvn install -Dlicense.skip=true`
+
 _Note the license operations will run from the directory where the command is executed.  Running the command in a higher up directory will apply to more files, which belong to child directories._
 
 File types accounted for: java, xml, xslt, xsd, wsdl, xsl, xslt, vm, html, js
