@@ -4,11 +4,7 @@ then running from the top directory of ojb main:
 
 `mvn clean install -DskipTests`
 
-In eclipse you can then select:  
-* File
-* import project 
-* maven project 
-* select the pom.xml at the top root dir of your ojb main repo.  
+In eclipse you can then select: File - Import Project - Maven Project - pom.xml(from ojb main repo root dir)
 This will import all the projects.
 
 Some manual steps are:
