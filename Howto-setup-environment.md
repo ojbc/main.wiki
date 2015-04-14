@@ -10,4 +10,4 @@ This will import all the projects.
 Some manual steps are:
 * Entity Resolution Resources being built first
 * Putting the ojb-certs/ in the user.home/ directory, for running tests.
-* Setting MAVEN_OPTS variable to alot 1.5GB max ram
+* Setting env var:  MAVEN_OPTS=-Xms1024m -Xmx1536m -XX:PermSize=512m
