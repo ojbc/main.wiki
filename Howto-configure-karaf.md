@@ -1,5 +1,10 @@
 `features:chooseurl camel 2.10.7`
  
+`install -s mvn:com.fasterxml.jackson.core/jackson-core/2.1.5`
+`install -s mvn:com.fasterxml.jackson.core/jackson-annotations/2.1.5`
+`install -s mvn:com.fasterxml.jackson.core/jackson-databind/2.1.5`
+`install -s mvn:org.wso2.balana/org.wso2.balana/1.0.0.wso2v8`
+
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j`
 `install -s mvn:commons-pool/commons-pool`
 `install -s mvn:commons-codec/commons-codec/1.6`
