@@ -8,6 +8,8 @@
 
 `install -s mvn:org.wso2.balana/org.wso2.balana/1.0.0.wso2v8`
 
+install javax.xml.stream(version>=1.0.0)
+
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j`
 
 `install -s mvn:commons-pool/commons-pool`
@@ -58,11 +60,11 @@
 
 `install -s mvn:org.ojbc.bundles.shared/ojb-fedquery-common`
  
-`install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary-common`
+`install -s mvn:org.ojbc.bundles.intermediaries/subscription-notification-service-intermediary-common`
 
 `install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary-hawaii`
 
-`install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary`
+`install -s mvn:org.ojbc.bundles.intermediaries/subscription-notification-service-intermediary`
   
 copy cfg file to etc directory
  
