@@ -1,43 +1,43 @@
-features:chooseurl camel 2.10.7
+`features:chooseurl camel 2.10.7`
  
-install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j
-install -s mvn:commons-pool/commons-pool
-install -s mvn:commons-codec/commons-codec/1.6
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j`
+`install -s mvn:commons-pool/commons-pool`
+`install -s mvn:commons-codec/commons-codec/1.6`
  
-install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-lang
-install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-collections/3.2.1_3
-install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-lang`
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-collections/3.2.1_3`
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6`
  
-install -s mvn:org.apache.httpcomponents/httpcore-osgi/4.2.5
-install -s mvn:org.apache.httpcomponents/httpclient-osgi/4.2.5
-install -s mvn:org.apache.commons/com.springsource.org.apache.commons.dbcp/1.2.2.osgi
+`install -s mvn:org.apache.httpcomponents/httpcore-osgi/4.2.5`
+`install -s mvn:org.apache.httpcomponents/httpclient-osgi/4.2.5`
+`install -s mvn:org.apache.commons/com.springsource.org.apache.commons.dbcp/1.2.2.osgi`
  
-install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-io
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-io`
  
-install -s mvn:org.osgi/org.osgi.enterprise/4.2.0
-install -s mvn:com.h2database/h2/1.3.174
-install -s mvn:com.mysql.jdbc/com.springsource.com.mysql.jdbc
+`install -s mvn:org.osgi/org.osgi.enterprise/4.2.0`
+`install -s mvn:com.h2database/h2/1.3.174`
+`install -s mvn:com.mysql.jdbc/com.springsource.com.mysql.jdbc`
  
-install -s mvn:org.apache.commons/commons-math3/3.2
+`install -s mvn:org.apache.commons/commons-math3/3.2`
  
-features:install camel-cxf
-features:install camel-saxon
-features:install camel-test
-features:install camel-mail
-features:install spring-jdbc
+`features:install camel-cxf`
+`features:install camel-saxon`
+`features:install camel-test`
+`features:install camel-mail`
+`features:install spring-jdbc`
  
-install -s mvn:org.ojbc.bundles.utilities/h2-mock-database
+`install -s mvn:org.ojbc.bundles.utilities/h2-mock-database`
  
-install -s mvn:org.ojbc.bundles.shared/ojb-resources-common
+`install -s mvn:org.ojbc.bundles.shared/ojb-resources-common`
  
-install -s mvn:org.ojbc.bundles.shared/ojb-osgi-common
-install -s mvn:org.ojbc.bundles.shared/ojb-common
-install -s mvn:org.ojbc.bundles.shared/ojb-camel-common
-install -s mvn:org.ojbc.bundles.shared/ojb-fedquery-common
+`install -s mvn:org.ojbc.bundles.shared/ojb-osgi-common`
+`install -s mvn:org.ojbc.bundles.shared/ojb-common`
+`install -s mvn:org.ojbc.bundles.shared/ojb-camel-common`
+`install -s mvn:org.ojbc.bundles.shared/ojb-fedquery-common`
  
-install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary-common
-install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary-hawaii
-install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary
+`install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary-common`
+`install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary-hawaii`
+`install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary`
  
  
  
