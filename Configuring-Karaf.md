@@ -8,7 +8,7 @@
 
 `install -s mvn:org.wso2.balana/org.wso2.balana/1.0.0.wso2v8`
 
-install javax.xml.stream(version>=1.0.0)
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.xstream`
 
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j`
 
