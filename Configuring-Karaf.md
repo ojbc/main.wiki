@@ -100,6 +100,8 @@ Entity Resolution
 
 `install -s mvn:org.ojbc.bundles.intermediaries/incident-report-request-service-intermediary`
  
+`install -s mvn:org.ojbc.bundles.intermediaries/person-search-request-service-intermediary`
+
 Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
 
 export JAVA_MIN_MEM=256M # Minimum memory for the JVM
