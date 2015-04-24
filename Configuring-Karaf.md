@@ -80,24 +80,11 @@ Criminal History
 
 `install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-criminal-history-intermediary`
  
- 
-New Common Stuff
-
-`install -s mvn:org.ojbc.bundles.shared/ojb-osgi-common`
-
-`install -s mvn:org.ojbc.bundles.shared/ojb-common`
-
-`install -s mvn:org.ojbc.bundles.shared/ojb-camel-common`
-
-`install -s mvn:org.ojbc.bundles.shared/ojb-fedquery-common`
- 
-Static Mock Adapter
-
 `install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter-osgi`
 
 `install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter `
  
-ER
+Entity Resolution
 
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.guava/11_1`
 
