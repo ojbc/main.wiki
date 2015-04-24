@@ -68,48 +68,48 @@ copy cfg file to etc directory
  
 Warrants
 
-install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-warrants-intermediary-hawaii
+`install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-warrants-intermediary-hawaii`
 
-install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-warrants-intermediary
+`install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-warrants-intermediary`
  
 Criminal History
 
-install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-criminal-history-intermediary-hawaii
+`install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-criminal-history-intermediary-hawaii`
 
-install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-criminal-history-intermediary
+`install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-criminal-history-intermediary`
  
  
 New Common Stuff
 
-install -s mvn:org.ojbc.bundles.shared/ojb-osgi-common
+`install -s mvn:org.ojbc.bundles.shared/ojb-osgi-common`
 
-install -s mvn:org.ojbc.bundles.shared/ojb-common
+`install -s mvn:org.ojbc.bundles.shared/ojb-common`
 
-install -s mvn:org.ojbc.bundles.shared/ojb-camel-common
+`install -s mvn:org.ojbc.bundles.shared/ojb-camel-common`
 
-install -s mvn:org.ojbc.bundles.shared/ojb-fedquery-common
+`install -s mvn:org.ojbc.bundles.shared/ojb-fedquery-common`
  
 Static Mock Adapter
 
-install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter-osgi
+`install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter-osgi`
 
-install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter 
+`install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter `
  
 ER
 
-install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.guava/11_1
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.guava/11_1`
 
-install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.jaxen/1.1.4_2
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.jaxen/1.1.4_2`
 
-install -s mvn:gov.nij.bundles.shared/Entity_Resolution_Resources
+`install -s mvn:gov.nij.bundles.shared/Entity_Resolution_Resources`
 
-install -s mvn:gov.nij.bundles.intermediaries/Entity_Resolution_Service_Intermediary_OSGi
+`install -s mvn:gov.nij.bundles.intermediaries/Entity_Resolution_Service_Intermediary_OSGi`
 
-install -s mvn:gov.nij.bundles.intermediaries/Entity_Resolution_Service_Intermediary
+`install -s mvn:gov.nij.bundles.intermediaries/Entity_Resolution_Service_Intermediary`
 
-install -s mvn:org.ojbc.bundles.intermediaries/firearm-registration-query-request-service-intermediary
+`install -s mvn:org.ojbc.bundles.intermediaries/firearm-registration-query-request-service-intermediary`
 
-install -s mvn:org.ojbc.bundles.intermediaries/incident-report-request-service-intermediary
+`install -s mvn:org.ojbc.bundles.intermediaries/incident-report-request-service-intermediary`
  
 Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
 
