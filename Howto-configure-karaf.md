@@ -1,34 +1,49 @@
 `features:chooseurl camel 2.10.7`
  
 `install -s mvn:com.fasterxml.jackson.core/jackson-core/2.1.5`
+
 `install -s mvn:com.fasterxml.jackson.core/jackson-annotations/2.1.5`
+
 `install -s mvn:com.fasterxml.jackson.core/jackson-databind/2.1.5`
+
 `install -s mvn:org.wso2.balana/org.wso2.balana/1.0.0.wso2v8`
 
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j`
+
 `install -s mvn:commons-pool/commons-pool`
+
 `install -s mvn:commons-codec/commons-codec/1.6`
  
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-lang`
+
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-collections/3.2.1_3`
+
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6`
  
 `install -s mvn:org.apache.httpcomponents/httpcore-osgi/4.2.5`
+
 `install -s mvn:org.apache.httpcomponents/httpclient-osgi/4.2.5`
+
 `install -s mvn:org.apache.commons/com.springsource.org.apache.commons.dbcp/1.2.2.osgi`
  
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-io`
  
 `install -s mvn:org.osgi/org.osgi.enterprise/4.2.0`
+
 `install -s mvn:com.h2database/h2/1.3.174`
+
 `install -s mvn:com.mysql.jdbc/com.springsource.com.mysql.jdbc`
  
 `install -s mvn:org.apache.commons/commons-math3/3.2`
  
 `features:install camel-cxf`
+
 `features:install camel-saxon`
+
 `features:install camel-test`
+
 `features:install camel-mail`
+
 `features:install spring-jdbc`
  
 `install -s mvn:org.ojbc.bundles.utilities/h2-mock-database`
@@ -36,50 +51,68 @@
 `install -s mvn:org.ojbc.bundles.shared/ojb-resources-common`
  
 `install -s mvn:org.ojbc.bundles.shared/ojb-osgi-common`
+
 `install -s mvn:org.ojbc.bundles.shared/ojb-common`
+
 `install -s mvn:org.ojbc.bundles.shared/ojb-camel-common`
+
 `install -s mvn:org.ojbc.bundles.shared/ojb-fedquery-common`
  
 `install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary-common`
+
 `install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary-hawaii`
+
 `install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary`
- 
- 
- 
+  
 copy cfg file to etc directory
  
 Warrants
+
 install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-warrants-intermediary-hawaii
+
 install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-warrants-intermediary
  
 Criminal History
+
 install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-criminal-history-intermediary-hawaii
+
 install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-criminal-history-intermediary
  
  
 New Common Stuff
+
 install -s mvn:org.ojbc.bundles.shared/ojb-osgi-common
+
 install -s mvn:org.ojbc.bundles.shared/ojb-common
+
 install -s mvn:org.ojbc.bundles.shared/ojb-camel-common
+
 install -s mvn:org.ojbc.bundles.shared/ojb-fedquery-common
  
 Static Mock Adapter
+
 install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter-osgi
-install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter
- 
+
+install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter 
  
 ER
+
 install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.guava/11_1
+
 install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.jaxen/1.1.4_2
+
 install -s mvn:gov.nij.bundles.shared/Entity_Resolution_Resources
+
 install -s mvn:gov.nij.bundles.intermediaries/Entity_Resolution_Service_Intermediary_OSGi
+
 install -s mvn:gov.nij.bundles.intermediaries/Entity_Resolution_Service_Intermediary
 
-
 install -s mvn:org.ojbc.bundles.intermediaries/firearm-registration-query-request-service-intermediary
+
 install -s mvn:org.ojbc.bundles.intermediaries/incident-report-request-service-intermediary
  
 Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
+
 export JAVA_MIN_MEM=256M # Minimum memory for the JVM
 export JAVA_MAX_MEM=1024M # Maximum memory for the JVM
 export JAVA_PERM_MEM=128M # Minimum perm memory for the JVM
