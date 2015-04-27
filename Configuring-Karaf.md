@@ -102,6 +102,9 @@ Entity Resolution
  
 `install -s mvn:org.ojbc.bundles.intermediaries/person-search-request-service-intermediary`
 
+
+***
+
 Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
 
 `export JAVA_MIN_MEM=256M `
@@ -112,5 +115,9 @@ Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
 
 `export JAVA_MAX_PERM_MEM=512M `
  
+
+***
+
+
 And the content of karat-home/etc/ojbc.context.services.cfg 
 placeholder-service-names=org.ojbc.bundles.intermediaries.person-query-service-criminal-history-intermediary-context,org.ojbc.bundles.intermediaries.person-query-service-warrants-intermediary-context,org.ojbc.bundles.intermediaries.person-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.firearm-registration-query-request-service-intermediary-context,org.ojbc.bundles.intermediaries.incident-report-request-service-intermediary-context
