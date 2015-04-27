@@ -1,3 +1,8 @@
+
+Add cfg files to karaf/etc: [org.apache.cxf.osgi.cfg](https://github.com/ojbc/main/blob/faba49b0873ee0a3e8e13d2b5e71a0327feea98d/intermediaries/arrest-reporting-service-intermediary-tests/src/main/config/org.apache.cxf.osgi.cfg) and [org.ops4j.pax.web.cfg​](https://github.com/ojbc/main/blob/faba49b0873ee0a3e8e13d2b5e71a0327feea98d/intermediaries/arrest-reporting-service-intermediary-tests/src/main/config/org.ops4j.pax.web.cfg​)
+
+The two cfg files are used for karaf to serve on a single port
+
 `features:chooseurl camel 2.10.7`
  
 `install -s mvn:com.fasterxml.jackson.core/jackson-core/2.1.5`
