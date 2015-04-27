@@ -104,10 +104,10 @@ Entity Resolution
 
 Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
 
-export JAVA_MIN_MEM=256M # Minimum memory for the JVM
-export JAVA_MAX_MEM=1024M # Maximum memory for the JVM
-export JAVA_PERM_MEM=128M # Minimum perm memory for the JVM
-export JAVA_MAX_PERM_MEM=512M # Maximum memory for the JVM
+`export JAVA_MIN_MEM=256M `
+`export JAVA_MAX_MEM=1024M`
+`export JAVA_PERM_MEM=128M `
+`export JAVA_MAX_PERM_MEM=512M `
  
 And the content of karat-home/etc/ojbc.context.services.cfg 
 placeholder-service-names=org.ojbc.bundles.intermediaries.person-query-service-criminal-history-intermediary-context,org.ojbc.bundles.intermediaries.person-query-service-warrants-intermediary-context,org.ojbc.bundles.intermediaries.person-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.firearm-registration-query-request-service-intermediary-context,org.ojbc.bundles.intermediaries.incident-report-request-service-intermediary-context
