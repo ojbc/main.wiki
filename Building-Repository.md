@@ -7,7 +7,7 @@
 ### Clone Repository:
 `git clone https://github.com/ojbc/main.git`
 
-### Build repository from the [root directory](https://github.com/ojbc/main):
+### Build from [root](https://github.com/ojbc/main) directory:
 `mvn clean install -DskipTests`
 
 ### Import eclipse projects
