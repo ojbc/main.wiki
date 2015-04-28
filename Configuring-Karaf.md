@@ -3,6 +3,8 @@ Add cfg files to karaf/etc: [org.apache.cxf.osgi.cfg](https://github.com/ojbc/ma
 
 The two cfg files are used for karaf to serve on a single port
 
+Add [gov.nij.intermediary.entityResolution.cfg](https://github.com/entityresolution/Entity_Resolution_Service_Intermediary/blob/master/src/main/resources/gov.nij.intermediary.entityResolution.cfg) to [karaf]/etc/
+
 ***
 
 Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
