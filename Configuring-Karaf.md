@@ -124,5 +124,6 @@ Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
 ***
 
 
-And the content of karat-home/etc/ojbc.context.services.cfg 
-placeholder-service-names=org.ojbc.bundles.intermediaries.person-query-service-criminal-history-intermediary-context,org.ojbc.bundles.intermediaries.person-query-service-warrants-intermediary-context,org.ojbc.bundles.intermediaries.person-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.firearm-registration-query-request-service-intermediary-context,org.ojbc.bundles.intermediaries.incident-report-request-service-intermediary-context
+Create a file: [karaf-home]/etc/ojbc.context.services.cfg, with the contents below:
+
+placeholder-service-names=org.ojbc.bundles.intermediaries.person-query-service-criminal-history-intermediary-context,org.ojbc.bundles.intermediaries.person-query-service-warrants-intermediary-context,org.ojbc.bundles.intermediaries.person-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.firearm-registration-query-request-service-intermediary-context,org.ojbc.bundles.intermediaries.incident-report-request-service-intermediary-context,org.ojbc.bundles.intermediaries.subscription-notification-service-intermediary-context,org.ojbc.bundles.intermediaries.vehicle-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.firearms-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.incident-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.juvenile-history-service-intermediary-context
