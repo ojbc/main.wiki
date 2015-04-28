@@ -3,6 +3,26 @@ Add cfg files to karaf/etc: [org.apache.cxf.osgi.cfg](https://github.com/ojbc/ma
 
 The two cfg files are used for karaf to serve on a single port
 
+***
+
+Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
+
+`export JAVA_MIN_MEM=256M `
+
+`export JAVA_MAX_MEM=1024M`
+
+`export JAVA_PERM_MEM=128M `
+
+`export JAVA_MAX_PERM_MEM=512M `
+ 
+***
+
+Create a file: [karaf-home]/etc/ojbc.context.services.cfg, with the contents below:
+
+placeholder-service-names=org.ojbc.bundles.intermediaries.person-query-service-criminal-history-intermediary-context,org.ojbc.bundles.intermediaries.person-query-service-warrants-intermediary-context,org.ojbc.bundles.intermediaries.person-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.firearm-registration-query-request-service-intermediary-context,org.ojbc.bundles.intermediaries.incident-report-request-service-intermediary-context,org.ojbc.bundles.intermediaries.subscription-notification-service-intermediary-context,org.ojbc.bundles.intermediaries.vehicle-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.firearms-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.incident-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.juvenile-history-service-intermediary-context
+
+***
+
 `features:chooseurl camel 2.10.7`
  
 `install -s mvn:com.fasterxml.jackson.core/jackson-core/2.1.5`
@@ -68,23 +88,15 @@ The two cfg files are used for karaf to serve on a single port
 `install -s mvn:org.ojbc.bundles.intermediaries/subscription-notification-service-intermediary-common`
 
 `install -s mvn:org.ojbc.bundles.intermediaries/subscription-notification-service-intermediary`
-  
-copy cfg file to etc directory
- 
-Warrants
-
+   
 `install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-warrants-intermediary`
  
-Criminal History
-
 `install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-criminal-history-intermediary`
  
 `install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter-osgi`
 
 `install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter `
  
-Entity Resolution
-
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.guava/11_1`
 
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.jaxen/1.1.4_2`
@@ -100,28 +112,6 @@ Entity Resolution
 `install -s mvn:org.ojbc.bundles.intermediaries/incident-report-request-service-intermediary`
  
 `install -s mvn:org.ojbc.bundles.intermediaries/person-search-request-service-intermediary`
-
-
-***
-
-Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
-
-`export JAVA_MIN_MEM=256M `
-
-`export JAVA_MAX_MEM=1024M`
-
-`export JAVA_PERM_MEM=128M `
-
-`export JAVA_MAX_PERM_MEM=512M `
- 
-
-***
-
-
-Create a file: [karaf-home]/etc/ojbc.context.services.cfg, with the contents below:
-
-placeholder-service-names=org.ojbc.bundles.intermediaries.person-query-service-criminal-history-intermediary-context,org.ojbc.bundles.intermediaries.person-query-service-warrants-intermediary-context,org.ojbc.bundles.intermediaries.person-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.firearm-registration-query-request-service-intermediary-context,org.ojbc.bundles.intermediaries.incident-report-request-service-intermediary-context,org.ojbc.bundles.intermediaries.subscription-notification-service-intermediary-context,org.ojbc.bundles.intermediaries.vehicle-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.firearms-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.incident-search-request-service-intermediary-context,org.ojbc.bundles.intermediaries.juvenile-history-service-intermediary-context
-
 
 ***
 
