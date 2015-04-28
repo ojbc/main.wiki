@@ -67,21 +67,15 @@ The two cfg files are used for karaf to serve on a single port
  
 `install -s mvn:org.ojbc.bundles.intermediaries/subscription-notification-service-intermediary-common`
 
-`install -s mvn:org.ojbc.bundles.intermediaries.sn/subscription-notification-service-intermediary-hawaii`
-
 `install -s mvn:org.ojbc.bundles.intermediaries/subscription-notification-service-intermediary`
   
 copy cfg file to etc directory
  
 Warrants
 
-`install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-warrants-intermediary-hawaii`
-
 `install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-warrants-intermediary`
  
 Criminal History
-
-`install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-criminal-history-intermediary-hawaii`
 
 `install -s mvn:org.ojbc.bundles.intermediaries/person-query-service-criminal-history-intermediary`
  
