@@ -111,6 +111,12 @@ Run the following commands from a karaf console after starting karaf:
  
 `install -s mvn:org.ojbc.bundles.intermediaries/person-search-request-service-intermediary`
 
+`install -s mvn:org.ojbc.bundles.intermediaries/incident-search-request-service-intermediary`
+
+`install -s mvn:org.ojbc.bundles.intermediaries/firearm-search-request-service-intermediary`
+
+`install -s mvn:org.ojbc.bundles.intermediaries/vehicle-search-request-service-intermediary`
+
 ***
 
 Runtime sample:
