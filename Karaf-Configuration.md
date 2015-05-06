@@ -27,8 +27,6 @@ Run the following commands from a karaf console after starting karaf:
 
 `install -s mvn:org.wso2.balana/org.wso2.balana/1.0.0.wso2v8`
 
-`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j`
-
 `install -s mvn:commons-pool/commons-pool`
 
 `install -s mvn:commons-codec/commons-codec/1.6`
@@ -64,6 +62,8 @@ Run the following commands from a karaf console after starting karaf:
 `features:install camel-mail`
 
 `features:install spring-jdbc`
+
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j`
  
 `install -s mvn:org.ojbc.bundles.utilities/h2-mock-database`
  
