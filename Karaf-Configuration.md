@@ -59,6 +59,8 @@ Run the following commands from a karaf console after starting karaf:
  
 `install -s mvn:org.apache.commons/commons-math3/3.2`
  
+`features:install camel-http4`
+
 `features:install camel-cxf`
 
 `features:install camel-saxon`
