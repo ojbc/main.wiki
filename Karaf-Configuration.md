@@ -1,9 +1,9 @@
 
 Add cfg files to karaf/etc: 
 
-[org.apache.cxf.osgi.cfg](https://github.com/ojbc/main/blob/faba49b0873ee0a3e8e13d2b5e71a0327feea98d/intermediaries/arrest-reporting-service-intermediary-tests/src/main/config/org.apache.cxf.osgi.cfg) 
+[org.apache.cxf.osgi.cfg](https://github.com/ojbc/main/blob/master/shared/ojb-karaf-config/etc/org.apache.cxf.osgi.cfg) 
 
-[org.ops4j.pax.web.cfg​](https://github.com/ojbc/main/blob/faba49b0873ee0a3e8e13d2b5e71a0327feea98d/intermediaries/arrest-reporting-service-intermediary-tests/src/main/config/org.ops4j.pax.web.cfg​) 
+[org.ops4j.pax.web.cfg​](https://github.com/ojbc/main/blob/master/shared/ojb-karaf-config/etc/org.ops4j.pax.web.cfg) 
 
 [ojbc.context.services.cfg] (https://github.com/ojbc/main/blob/master/shared/ojb-karaf-config/etc/ojbc.context.services.cfg)
 
