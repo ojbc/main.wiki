@@ -119,6 +119,10 @@ Run the following commands from a karaf console after starting karaf:
 
 `install -s mvn:org.ojbc.bundles.intermediaries/vehicle-search-request-service-intermediary`
 
+`install -s mvn:org.ojbc.bundles.intermediaries/policy-acknowledgement-service-intermediary`
+
+`install -s mvn:org.ojbc.bundles.shared/ojb-policy-decision-point-service`
+
 ***
 
 Runtime sample:
