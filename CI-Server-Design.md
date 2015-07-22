@@ -18,6 +18,7 @@ jdk-6u45-linux-x64-rpm.bin was executed to install java
 * A setenv.sh file was added to /opt/tomcat/bin/ having contents: export CATALINA_OPTS="-Xms512m -Xmx1024m -XX:PermSize=256m -XX:MaxPermSize=512m -Dhudson.DNSMultiCast.disabled=true
 * The Dhudson.DNSMultiCast.disabled param is to prevent a jmnds bug from filling logs with loops of dns exceptions
 * Tomcat started via:  `sudo -u tomcat /opt/tomcat/bin/catalina.sh start`
+* A fedora daemon service script was added: /etc/init.d/tomcat - for auto start when rebooting vm but hasn't been tested
 
 ### jenkins
 * jenkins.war was deployed to tomcat.
