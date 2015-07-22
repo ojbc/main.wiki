@@ -16,7 +16,7 @@ jdk-6u45-linux-x64-rpm.bin was executed to install java
 * No tomcat admin user was enabled
 * chown used for tomcat user to own /opt/tomcat/ directory
 * A setenv.sh file was added to /opt/tomcat/bin/ - to set max memory at 1GB RAM and .5GB PermSpace max
-* Tomcat started via:  `sudo -u tomcat /opt/tomcat/catalina.sh start`
+* Tomcat started via:  `sudo -u tomcat /opt/tomcat/bin/catalina.sh start`
 
 ### jenkins
 * jenkins.war was deployed to tomcat.
