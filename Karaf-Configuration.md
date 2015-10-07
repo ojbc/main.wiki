@@ -24,7 +24,11 @@ Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
 Run the following commands from a karaf console after starting karaf:
 
 `features:chooseurl camel 2.10.7`
- 
+
+`features:addurl mvn:org.ops4j.pax.web/pax-web-features/2.1.0/xml/features`
+
+`features:install pax-jetty`
+
 `install -s mvn:com.fasterxml.jackson.core/jackson-core/2.1.5`
 
 `install -s mvn:com.fasterxml.jackson.core/jackson-annotations/2.1.5`
