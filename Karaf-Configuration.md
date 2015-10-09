@@ -11,7 +11,7 @@ These cfg files are used for karaf to serve on a single port and to start the in
 
 ***
 
-Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file
+Increase the jvm memory of karaf, in karaf-home/bin/setenv add to the file.  In the windows use 'set' instead of 'export':
 
 `export JAVA_MIN_MEM=256M `
 
