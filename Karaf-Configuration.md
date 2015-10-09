@@ -76,6 +76,11 @@ Run the following commands from a karaf console after starting karaf:
 `features:install spring-jdbc`
 
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j`
+
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.guava/11_1`
+
+`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.jaxen/1.1.4_2`
+
  
 `install -s mvn:org.ojbc.bundles.utilities/h2-mock-database`
  
@@ -100,10 +105,6 @@ Run the following commands from a karaf console after starting karaf:
 `install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter-osgi`
 
 `install -s mvn:org.ojbc.bundles.adapters/static-mock-adapter `
- 
-`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.guava/11_1`
-
-`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.jaxen/1.1.4_2`
 
 `install -s mvn:gov.nij.bundles.shared/Entity_Resolution_Resources`
 
