@@ -2,7 +2,7 @@
 ### Pre-build steps:
 * Ensure using jdk6
 * Set environment variable:  `MAVEN_OPTS=-Xms1024m -Xmx1536m -XX:PermSize=512m`
-* Build separate project:  [Entity_Resolution_Resources](https://github.com/entityresolution/Entity_Resolution_Resources) 
+* Build separate project:  [Entity_Resolution_Resources](https://github.com/ojbc/entity-resolution) 
 * Copy [ojb-certs/](https://github.com/ojbc/main/tree/master/shared/ojb-certs) to developer user.home/ directory(required to run tests)
 
 ### Clone Repository:
