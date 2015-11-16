@@ -16,7 +16,7 @@ select: File - Import Project - Maven Project - pom.xml(from ojb main repo root 
 
 ### Optional
 Build separate projects:
-[Entity_Resolution_Service_Intermediary] (https://github.com/entityresolution/Entity_Resolution_Service_Intermediary), [Entity_Resolution_Service_Intermediary_OSGi] (https://github.com/entityresolution/Entity_Resolution_Service_Intermediary_OSGi)
+[Entity_Resolution_Service_Intermediary] (https://github.com/ojbc/entity-resolution/tree/master/Entity_Resolution_Service_Intermediary), [Entity_Resolution_Service_Intermediary_OSGi] (https://github.com/ojbc/entity-resolution/tree/master/Entity_Resolution_Service_Intermediary_OSGi)
 
 _These projects are required to be built and deployed to an osgi container in order to run an ojb federated query, but they are not required to be built before building the ojb main repository_
 
