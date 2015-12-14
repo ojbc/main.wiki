@@ -4,7 +4,8 @@
 
 ## Requirements  
 
-* Have gpg2 installed with ojb public/private key available(obtained elsewhere)  
+* Have [gpg2](https://www.gnupg.org/) installed with ojb public/private key available(obtained elsewhere)  
+  
 * Configure local maven file:   ~/.m2/settings.xml  
 -Specify Sonatype account credentials  
 -Specify gpg2 passphrase for artifact signatures  
