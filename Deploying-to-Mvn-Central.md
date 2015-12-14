@@ -2,15 +2,15 @@
 ## Deploy   
     mvn clean deploy -P release  
 
-### Requirements  
+## Requirements  
 
 * Configure local maven file:   ~/.m2/settings.xml  
-1. specify Sonatype account credentials  
-2. specify gpg2 passphrase for artifact signatures  
+-Specify Sonatype account credentials  
+-Specify gpg2 passphrase for artifact signatures  
 
 * Have gpg2 installed with ojb public/private key available(obtained elsewhere)  
 
-### Details  
+## Details  
   
 Initially - a jira issue was created with Sonatype:  reqesting the org.ojbc group id be created - they did this.  
   
@@ -32,7 +32,7 @@ Note there are three levels an artifact must pass though.  The ojb mvn plugins h
 2. Release area - quality control enforced before arrival  
 3. Mvn Central Repo - auto mirrored from release area within 10 minutes  
   
-### References  
+## References  
 [http://central.sonatype.org/pages/producers.html](http://central.sonatype.org/pages/producers.html)  
 [http://central.sonatype.org/pages/ossrh-guide.html](http://central.sonatype.org/pages/ossrh-guide.html)  
 [http://central.sonatype.org/pages/apache-maven.html](http://central.sonatype.org/pages/apache-maven.html)  
