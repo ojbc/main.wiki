@@ -1,0 +1,43 @@
+
+# How to deploy to the Maven Central Repo
+
+    mvn clean deploy -P release
+
+### Requirements
+
+* Configure local maven file:   ~/.m2/settings.xml
+1. specify Sonatype account credentials
+2. specify gpg2 passphrase for artifact signatures
+
+* Have gpg2 installed with ojb public/private key available(obtained elsewhere)
+
+### Details
+
+Initially - a jira issue was created with Sonatype:  reqesting the org.ojbc group id be created - they did this.
+
+The ojb root pom configures mvn plugins(inherited by all projects) for deploying artifacts to Maven Central.  Deployment can be run from ojb root or from  an individual project.
+
+Sonatype governs the Maven Central Repo.  The plugin settings ensure that artifact deployments will conform with Sonatype quality-control rules.
+* a javadoc jar is generated(currently empty)
+* a source jar is generated with ojb java source files
+
+For each file deployed ex:  jar, pom, war:  an .asc signature file must be provided
+The .asc signature file is created with a "Gnu Privacy Guard" cmd line utility (GPG) which is called by the "maven-gpg-plugin"
+
+The plugins for:  javadoc jar, source jar and gpg2 signature - are associated with a maven profile "release".  These plugins are only run when the release profile is specified as a mvn command parameter.
+
+There is one ojb project that has to duplicate all plugin configurations:  ojb-build-common.  This is to avoid a cyclic dependency.
+
+Note there are three levels an artifact must pass though.  The ojb mvn plugins handle this for the developer.
+1. Staging area - quality control not enforced
+2. Release area - quality control enforced before arrival
+3. Mvn Central Repo - auto mirrored from release area within 10 minutes
+
+### References
+[http://central.sonatype.org/pages/producers.html](http://central.sonatype.org/pages/producers.html)
+[http://central.sonatype.org/pages/ossrh-guide.html](http://central.sonatype.org/pages/ossrh-guide.html)
+[http://central.sonatype.org/pages/apache-maven.html](http://central.sonatype.org/pages/apache-maven.html)
+[http://repo1.maven.org/maven2/org/ojbc/](http://repo1.maven.org/maven2/org/ojbc/)
+[https://oss.sonatype.org/#nexus-search;quick~ojbc](https://oss.sonatype.org/#nexus-search;quick~ojbc)
+[https://www.gnupg.org/](https://www.gnupg.org/)
+[http://sourceforge.net/p/gpgosx/docu/Download/](http://sourceforge.net/p/gpgosx/docu/Download/)
