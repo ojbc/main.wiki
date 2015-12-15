@@ -34,7 +34,7 @@ Note there are three levels an artifact must pass though.  The ojb mvn plugins h
   
 The public key can be seen from:  
     gpg2 --list-keys  
-/Users/*****/.gnupg/pubring.kbx  
+/Users/?/.gnupg/pubring.kbx  
 -------------------------------------  
 pub   rsa2048/708573A6 2015-12-11  
 uid         [ultimate] SEARCH <info@ojbc.org>  
