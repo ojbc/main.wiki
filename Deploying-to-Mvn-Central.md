@@ -32,16 +32,16 @@ Note there are three levels an artifact must pass though.  The ojb mvn plugins h
 2. Release area - quality control enforced before arrival  
 3. Mvn Central Repo - auto mirrored from release area within 10 minutes  
   
-The public key appears as:  
-prompt$ gpg2 --list-keys  
+The public key can be seen from:  
+    gpg2 --list-keys  
 /Users/*****/.gnupg/pubring.kbx  
 -------------------------------------  
 pub   rsa2048/708573A6 2015-12-11  
 uid         [ultimate] SEARCH <info@ojbc.org>  
 sub   rsa2048/992032B4 2015-12-11  
 
-It was exported by:  
-prompt$ gpg2 --export -a -o MvnCentralOjbPublicKey 'SEARCH <info@ojbc.org>'  
+It was exported via:  
+    gpg2 --export -a -o MvnCentralOjbPublicKey 'SEARCH <info@ojbc.org>'  
 
   
 ## References  
