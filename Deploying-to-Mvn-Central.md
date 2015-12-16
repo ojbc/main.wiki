@@ -7,6 +7,7 @@
 * Have [gpg2](https://www.gnupg.org/) installed with ojb public/private key available(obtained elsewhere)  
   
 * Configure local maven file:   ~/.m2/[settings.xml](https://raw.githubusercontent.com/ojbc/main/Java8/shared/ojb-build-common/src/main/config/mvn/settings.xml)  
+-Create Sonatype account  
 -Specify Sonatype account credentials  
 -Specify gpg2 passphrase for artifact signatures  
 
@@ -22,6 +23,8 @@ Sonatype governs the Maven Central Repo.  The plugin settings ensure that artifa
   
 For each file deployed ex:  jar, pom, war:  an .asc signature file must be provided.  
 The .asc signature file is created with a "Gnu Privacy Guard" cmd line utility (GPG) which is called by the "maven-gpg-plugin"  
+  
+The public key was published to the keyserver hkp://pool.sks-keyservers.net  
   
 The plugins for:  javadoc jar, source jar and gpg2 signature - are associated with a maven profile "release".  These plugins are only run when the release profile is specified as a mvn command parameter.  
 
