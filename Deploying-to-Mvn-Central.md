@@ -6,7 +6,7 @@
 
 * Have [gpg2](https://www.gnupg.org/) installed with ojb public/private key available(obtained elsewhere)  
   
-* Configure local maven file:   ~/.m2/settings.xml  
+* Configure local maven file:   ~/.m2/[settings.xml](https://raw.githubusercontent.com/ojbc/main/Java8/shared/ojb-build-common/src/main/config/mvn/settings.xml)  
 -Specify Sonatype account credentials  
 -Specify gpg2 passphrase for artifact signatures  
 
