@@ -43,7 +43,7 @@ Run the following commands from a karaf console after starting karaf:
  
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-lang`
 
-`install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-collections/3.2.1_3`
+`install -s mvn:commons-collections/commons-collections/3.2.1`
 
 `install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6`
  
