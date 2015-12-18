@@ -24,7 +24,7 @@ steps for karaf 3 and jdk 8
     install -s mvn:org.wso2.balana/org.wso2.balana/1.0.0.wso2v8  
     install -s mvn:commons-pool/commons-pool  
     install -s mvn:commons-codec/commons-codec/1.6  
-    install -s mvn:commons-collections/commons-collections/3.2.1  
+    install -s mvn:commons-collections/commons-collections/3.2.2
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6  
     install -s mvn:org.apache.commons/com.springsource.org.apache.commons.dbcp/1.2.2.osgi  
     install -s mvn:org.osgi/org.osgi.enterprise/4.2.0  
