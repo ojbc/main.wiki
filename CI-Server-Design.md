@@ -1,6 +1,14 @@
 
 ## Fedora 64bit OS
 /etc/sysctl.conf was edited to add vm.overcommit_memory = 1 because of memory issues? see http://bryanmarty.com/2012/01/14/forking-jvm/ 
+
+utility paxctl rpm was installed
+http://copr-be.cloud.fedoraproject.org/results/tommyj/grsecurity/fedora-20-x86_64/paxctl-0.9-1.fc20/
+[chris@ip-104-238-98-187 ~]$ sudo paxctl -c /usr/bin/java
+file /usr/bin/java had a PT_GNU_STACK program header, converted
+sudo paxctl -m /usr/bin/java
+http://www.theshell.guru/native-memory-allocation-mmap-failed-to-map-xx-bytes-for-committing-reserved-memory-jdk-1-8-centos-6-7/
+
 ### jdk
 jdk-6u45-linux-x64-rpm.bin was executed to install java
 
