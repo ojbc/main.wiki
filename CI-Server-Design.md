@@ -4,6 +4,13 @@
 ### jdk
 jdk-6u45-linux-x64-rpm.bin was executed to install java
 
+utility paxctl rpm was installed
+http://copr-be.cloud.fedoraproject.org/results/tommyj/grsecurity/fedora-20-x86_64/paxctl-0.9-1.fc20/
+[chris@ip-104-238-98-187 ~]$ sudo paxctl -c /usr/bin/java
+file /usr/bin/java had a PT_GNU_STACK program header, converted
+sudo paxctl -m /usr/bin/java
+http://www.theshell.guru/native-memory-allocation-mmap-failed-to-map-xx-bytes-for-committing-reserved-memory-jdk-1-8-centos-6-7/
+
 ### maven
 * apache-maven-3.2.5-bin.tar.gz was extracted to /opt/
 * An m2_home environment variable was set.
