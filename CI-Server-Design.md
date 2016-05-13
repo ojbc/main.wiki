@@ -1,6 +1,6 @@
 
 ## Fedora 64bit OS
-
+/etc/sysctl.conf was edited to add vm.overcommit_memory = 1 because of memory issues? see http://bryanmarty.com/2012/01/14/forking-jvm/ 
 ### jdk
 jdk-6u45-linux-x64-rpm.bin was executed to install java
 
