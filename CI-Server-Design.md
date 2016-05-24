@@ -43,6 +43,9 @@ http://www.theshell.guru/native-memory-allocation-mmap-failed-to-map-xx-bytes-fo
 * The jenkins git plugin was installed into Jenkins so git could be used by ojb build projects
 * The jenkins email-ext plugin was installed, to allow custom rules for auto email triggers
 
+### scripts
+* A script named cleanBuildContext.sh was added to the directory: /var/jenkins_scripts.  This script cleans the workspace, refreshes the certs allowing for a clean build.
+
 ### svn/git
 * yum package manager was used to install svn and git
 
