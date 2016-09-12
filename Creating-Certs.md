@@ -10,10 +10,10 @@ openssl pkcs12 -export -in MyCertificate.cer -inkey MyPrivateKey.key -out MyPFXF
 
 Download portecle For GUI for stesp 4,5,6  
 
-4) Create Keystore with PFX file imported and ITCA broker cert  
+4) Create Keystore with PFX file imported and ojb project cert  
 
-5) Create truststore with ITCA cert in it  
+5) Create truststore with ojb project cert in it  
 
-6) Update ITCA keystore to include new minted cert  
+6) Update ojb project keystore to include new minted cert  
 
 https://www.sslshopper.com/article-most-common-openssl-commands.html   covers the steps for creating a key, a csr, a cert, converting to PFX, etc  
