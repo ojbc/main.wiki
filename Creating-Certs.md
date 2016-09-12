@@ -10,10 +10,12 @@ openssl pkcs12 -export -in MyCertificate.cer -inkey MyPrivateKey.key -out MyPFXF
 
 Download portecle For GUI for stesp 4,5,6  
 
-4) Create Keystore with PFX file imported and ojb project cert  
+4) Create Keystore with PFX file imported and the broker's certificate (or the certificate of the service you are calling). 
 
-5) Create truststore with ojb project cert in it  
+5) Create truststore with the broker's certificate (or the certificate of the service you are calling). 
 
-6) Update ojb project keystore to include new minted cert  
+6) Update the keystore / truststore of the service you are calling with the certificate you just created.
+
+It is important to ensure that the private key is secured and never leaves the server it was created on.
 
 https://www.sslshopper.com/article-most-common-openssl-commands.html   covers the steps for creating a key, a csr, a cert, converting to PFX, etc  
