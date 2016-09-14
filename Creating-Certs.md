@@ -19,3 +19,11 @@ Download portecle For GUI for stesp 4,5,6
 It is important to ensure that the private key is secured and never leaves the server it was created on.
 
 https://www.sslshopper.com/article-most-common-openssl-commands.html   covers the steps for creating a key, a csr, a cert, converting to PFX, etc  
+
+-----------------------------------------------------------------
+
+  or just run this command:  
+
+keytool -genkey -keyalg RSA -alias selfsigned -keystore keystore.jks -storepass password -validity 360 -keysize 2048  
+
+https://www.sslshopper.com/article-how-to-create-a-self-signed-certificate-using-java-keytool.html
