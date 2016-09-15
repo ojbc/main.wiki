@@ -3,10 +3,10 @@
     openssl genrsa -out MyPrivateKey.key 2048
 
 2) From private key, self-sign cert  
-    openssl req -out CSR.csr -key privateKey.key -new (answer all questions with values appropriate for client machine)  
+    openssl req -key MyPrivateKey.key -new -x509 -days 3650 -out Connector.cer (answer all questions with values appropriate for client machine)  
 
 3) Create PFX file from self - signed cert  
-openssl pkcs12 -export -in MyCertificate.cer -inkey MyPrivateKey.key -out MyPFXFile.pfx  
+openssl pkcs12 -export -in Connector.cer -inkey MyPrivateKey.key -out MyPFXFile.pfx  
 
 Download portecle For GUI for stesp 4,5,6  
 
