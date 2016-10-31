@@ -46,6 +46,7 @@ steps for karaf 3 and jdk 8
 
 ---------------------------------------------------------------------
 Needed by Custody analytics data store adapter on SQL server instance
+---------------------------------------------------------------------  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.poi
     install -s mvn:org.samba.jcifs/com.springsource.jcifs
     install -s mvn:net.sourceforge.jtds/com.springsource.net.sourceforge.jtds
