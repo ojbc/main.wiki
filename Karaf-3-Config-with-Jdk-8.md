@@ -19,11 +19,8 @@ steps for karaf 3 and jdk 8
 
     feature:install pax-jetty  
 
-    install -s mvn:com.fasterxml.jackson.core/jackson-core/2.1.5  
-    install -s mvn:com.fasterxml.jackson.core/jackson-annotations/2.1.5  
-    install -s mvn:com.fasterxml.jackson.core/jackson-databind/2.1.5  
     install -s mvn:org.wso2.balana/org.wso2.balana/1.0.0.wso2v8  
-    install -s mvn:commons-pool/commons-pool  
+    install -s mvn:commons-pool/commons-pool/1.6  
     install -s mvn:commons-codec/commons-codec/1.6  
     install -s mvn:commons-collections/commons-collections/3.2.2
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6  
@@ -33,7 +30,7 @@ steps for karaf 3 and jdk 8
     install -s mvn:com.mysql.jdbc/com.springsource.com.mysql.jdbc  
     install -s mvn:org.apache.commons/commons-math3/3.2  
 
-    feature:install spring-jdbc/3.2.14.RELEASE_1  
+    feature:install spring-jdbc/3.2.17.RELEASE_1  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.guava/11_1  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.jaxen/1.1.4_2  
