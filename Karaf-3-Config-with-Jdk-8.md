@@ -44,7 +44,12 @@ steps for karaf 3 and jdk 8
     install -s mvn:org.ojbc.bundles.shared/ojb-camel-common  
     install -s mvn:org.ojbc.bundles.shared/ojb-fedquery-common  
 
-------------------------------------------------------  
+---------------------------------------------------------------------
+Needed by Custody analytics data store adapter on SQL server instance
+install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.poi
+install -s mvn:org.samba.jcifs/com.springsource.jcifs
+install -s mvn:net.sourceforge.jtds/com.springsource.net.sourceforge.jtds
+---------------------------------------------------------------------  
 A new format for one of the cfg files:
   
 When pasting in the web.cfg, they switch the keystore and key password  
