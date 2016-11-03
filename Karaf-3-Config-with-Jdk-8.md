@@ -2,6 +2,7 @@
 steps for karaf 3 and jdk 8  
 -------------------------------------------------------------  
     feature:repo-add camel 2.14.4  
+    feature:repo-add cxf 3.0.5
     feature:install cxf  
     feature:install camel  
     feature:install camel-saxon  
@@ -30,7 +31,7 @@ steps for karaf 3 and jdk 8
     install -s mvn:com.mysql.jdbc/com.springsource.com.mysql.jdbc  
     install -s mvn:org.apache.commons/commons-math3/3.2  
 
-    feature:install spring-jdbc/3.2.17.RELEASE_1  
+    feature:install spring-jdbc/3.2.14.RELEASE_1  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.guava/11_1  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.jaxen/1.1.4_2  
