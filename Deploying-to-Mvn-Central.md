@@ -1,6 +1,6 @@
 
 ## Deploy   
-    mvn clean deploy -P release  
+    mvn clean deploy -P release --fail-never -Dmaven.test.failure.ignore=false -DskipLocalStaging=true  
 
 ## Requirements  
 
@@ -53,3 +53,20 @@ It was exported via:
 [https://oss.sonatype.org/#nexus-search;quick~ojbc](https://oss.sonatype.org/#nexus-search;quick~ojbc)  
 [https://www.gnupg.org/](https://www.gnupg.org/)  
 [http://sourceforge.net/p/gpgosx/docu/Download/](http://sourceforge.net/p/gpgosx/docu/Download/)  
+
+## Maven parameters  
+--fail-never
+* Instructs the multi-module build to continue to the end (even if certain projects failed in the middle).  This allows later successfully built projects to be deployed even when other prior/earlier built projects failed.
+
+-Dmaven.test.failure.ignore=false    
+* Using this to return to mvn defaults - by counteracting the "true" value set by jenkins out-of-the-box.  Changing this to false allows a project to "fail" building (jenkins red) instead of allowing it to merely be yellow "unstable".  We want this so that successive maven phases will not happen ie "deploy" after a previous failing phase ie "test"
+
+-DskipLocalStaging=true
+* Instructing the nexus staging plugin to just upload the artifacts to central after they are built for each project -- instead of the default behavior which is to wait until the end of building all the projects and then create a local staging area and then uploading all the projects right there at the end.
+* We need the projects to upload after each project is built(instead of all at the end) - so we can allow certain projects to not upload(when their tests failed)
+
+https://issues.jenkins-ci.org/browse/JENKINS-8065
+
+https://issues.jenkins-ci.org/browse/JENKINS-24655
+
+https://github.com/sonatype/nexus-maven-plugins/tree/master/staging/maven-plugin
