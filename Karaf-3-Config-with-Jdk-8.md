@@ -44,6 +44,8 @@ steps for karaf 3 and jdk 8
     install -s mvn:org.ojbc.bundles.shared/ojb-common  
     install -s mvn:org.ojbc.bundles.shared/ojb-camel-common  
     install -s mvn:org.ojbc.bundles.shared/ojb-fedquery-common  
+    install -s mvn:org.ojbc.bundles.shared/ojb-policy-decision-point-service  
+    install -s mvn:org.ojbc.bundles.intermediaries/policy-acknowledgement-service-intermediary  
 
 ---------------------------------------------------------------------
 Needed by Custody analytics data store adapter on SQL server instance
