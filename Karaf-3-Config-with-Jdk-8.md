@@ -52,6 +52,9 @@ Needed by Custody analytics data store adapter on SQL server instance
     install -s mvn:org.samba.jcifs/com.springsource.jcifs
     install -s mvn:net.sourceforge.jtds/com.springsource.net.sourceforge.jtds
 ---------------------------------------------------------------------  
+
+This file:  etc/org.apache.cxf.osgi.cfg  must contain org.apache.cxf.servlet.context=/OJB
+
 A new format for one of the cfg files:
   
 When pasting in the web.cfg, they switch the keystore and key password  
