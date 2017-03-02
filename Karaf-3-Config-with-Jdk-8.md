@@ -11,7 +11,7 @@ steps for karaf 3 and jdk 8
     feature:install camel-http4  
     feature:install camel-test  
     feature:install camel-mail  
-    feature:install camel-quartz
+    feature:install camel-quartz2
   
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.commons-lang  
     install -s mvn:org.apache.httpcomponents/httpcore-osgi/4.2.5  
