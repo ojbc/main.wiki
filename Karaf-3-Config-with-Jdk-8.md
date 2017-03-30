@@ -30,6 +30,12 @@ steps for karaf 3 and jdk 8
     install -s mvn:com.h2database/h2/1.3.174  
     install -s mvn:com.mysql.jdbc/com.springsource.com.mysql.jdbc  
     install -s mvn:org.apache.commons/commons-math3/3.2  
+    install -s mvn:org.codehaus.jackson/jackson-core-asl/1.9.5
+    install -s mvn:org.codehaus.jackson/jackson-mapper-asl/1.9.5
+    install -s mvn:org.codehaus.jackson/jackson-jaxrs/1.9.5
+
+    #Used to install the spring client libraries
+    feature:install spring-security
 
     feature:install spring-jdbc/3.2.14.RELEASE_1  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j  
