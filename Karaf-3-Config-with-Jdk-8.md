@@ -55,6 +55,15 @@ steps for karaf 3 and jdk 8
     install -s mvn:org.ojbc.bundles.intermediaries/policy-acknowledgement-service-intermediary  
 
 ---------------------------------------------------------------------
+Entity Resolution Bundles
+---------------------------------------------------------------------  
+    install -s mvn:org.ojbc.bundles.shared/Entity_Resolution_Resources
+    install -s mvn:org.ojbc.bundles.intermediaries/Entity_Resolution_Service_Intermediary_OSGi
+    install -s mvn:org.ojbc.bundles.intermediaries/Entity_Resolution_Service_Intermediary
+
+---------------------------------------------------------------------  
+
+---------------------------------------------------------------------
 Needed by Custody analytics data store adapter on SQL server instance
 ---------------------------------------------------------------------  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.poi
