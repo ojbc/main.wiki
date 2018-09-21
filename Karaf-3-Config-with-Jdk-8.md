@@ -2,7 +2,7 @@
 steps for karaf 3 and jdk 8  
 -------------------------------------------------------------  
     feature:repo-add camel 2.14.4  
-    feature:repo-add cxf 3.0.5
+    feature:repo-add cxf 3.0.6
     feature:install cxf  
     feature:install camel  
     feature:install camel-saxon  
