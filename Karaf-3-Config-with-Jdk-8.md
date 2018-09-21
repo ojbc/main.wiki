@@ -37,7 +37,7 @@ steps for karaf 3 and jdk 8
     #Used to install the spring client libraries
     feature:install spring-security
 
-    feature:install spring-jdbc/3.2.14.RELEASE_1  
+    feature:install spring-jdbc/3.2.18.RELEASE_1  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.dom4j  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.guava/11_1  
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.jaxen/1.1.4_2  
