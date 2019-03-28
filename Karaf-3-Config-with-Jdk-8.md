@@ -27,7 +27,7 @@ steps for karaf 3 and jdk 8
     install -s mvn:org.apache.servicemix.bundles/org.apache.servicemix.bundles.velocity/1.7_6  
     install -s mvn:org.apache.commons/com.springsource.org.apache.commons.dbcp/1.2.2.osgi  
     install -s mvn:org.osgi/org.osgi.enterprise/4.2.0  
-    install -s mvn:com.h2database/h2/1.3.174  
+    install -s mvn:com.h2database/h2/1.4.199  
     install -s mvn:com.mysql.jdbc/com.springsource.com.mysql.jdbc  
     install -s mvn:org.apache.commons/commons-math3/3.2  
     install -s mvn:org.codehaus.jackson/jackson-core-asl/1.9.5
