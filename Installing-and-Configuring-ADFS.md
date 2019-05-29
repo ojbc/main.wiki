@@ -109,7 +109,7 @@ The URL in the [ADFS Installation](#adfs-installation) section of this document 
 
 # Installation and Configuration Tips
 
-##Administrator Privileges
+## Administrator Privileges
 
 Since ADFS needs to communicate with Active Directory, when installing ADFS you will need the credentials for an account with Active Directory administrator privileges.  
 
@@ -126,7 +126,18 @@ ADFS uses this certificate to sign the token (SAML Assertion) sent to the relyin
 ### Token-Decrypting Certificate 
 ADFS can use this certificate to encrypt the payload of a SAML token.  This certificate is is rarely used in practice since the SAML assertions are always sent over a secure SSL connection. 
 
-**Service Account**
+## Service Account
 
 ADFS requires a service account; this can be a standard service account or a group-managed service account.  
 
+## Exporting and Importing Rules
+
+It’s common that once you create claims rules in ADFS that you may want to export these and import elsewhere.  For instance, you may want to have multiple relying parties in a single ADFS instance with the same claims rules or this is handy in the case that you need to create an entirely new instance of ADFS but want to preserve the rules.
+
+To do this, you must open a PowerShell window as Administrator.  
+To export rules, run a command like the following.  The “**Name**” is the name of the Relying Party Trust from which you would like to export the rules.    
+
+`(Get-AdfsRelyingPartyTrust -Name "OJBC Demostate SP").IssuanceTransformRules | Out-File "C:\claimsrules.txt"`
+
+To import rules, run a command like the following.  The “**TargetName**” is the name of the Relying Party Trust where you would like to import the rules.  
+`Set-AdfsRelyingPartyTrust -TargetName "OJBC Demostate SP" -IssuanceTransformRulesFile "C:\claimsrules.txt" `
