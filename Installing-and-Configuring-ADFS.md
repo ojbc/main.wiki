@@ -161,3 +161,4 @@ You will then need to place a copy of the new certificate on the ADFS proxy serv
 2. Enter a federation service name, this must be the name that resolves to the internal ADFS server (this would align with the CN on the SSL cert)
 3. Provide log in credentials of an account with admin privileges on the ADFS server (not the proxy server)
 4. Select the new cert
+5. You should now see a message indicating that the web service proxy has been configured successfully
