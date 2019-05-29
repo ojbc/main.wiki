@@ -12,6 +12,9 @@
   * [Certificates](#certificates)
   * [Service Account](#service-account)
   * [Exporting and Importing Rules](#exporting-and-importing-rules)
+- [Troubleshooting](#troubleshooting)
+  * [HTTP 503 Error](#http-503-error)
+
 # Overview
 ADFS is a Microsoft Identity Provider, that implements SAML 2.0.  ADFS is proprietary in that it only interfaces with Active Directory, and no other credential repository.  
 
@@ -144,3 +147,6 @@ To export rules, run a command like the following.  The “**Name**” is the na
 
 To import rules, run a command like the following.  The “**TargetName**” is the name of the Relying Party Trust where you would like to import the rules.  
 `Set-AdfsRelyingPartyTrust -TargetName "OJBC Demostate SP" -IssuanceTransformRulesFile "C:\claimsrules.txt" `
+
+# Troubleshooting
+## HTTP 503 Error
