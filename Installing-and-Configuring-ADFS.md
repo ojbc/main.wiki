@@ -6,6 +6,7 @@
   * [Add Claims Rules](#add-claims-rules)
     + [From LDAP](#from-ldap)
     + [From SQL Database](#from-sql-database)
+    + [Static or Hybrid Attributes](#static-or-hybrid-attributes)
 # Overview
 ADFS is a Microsoft Identity Provider, that implements SAML 2.0.  ADFS is proprietary in that it only interfaces with Active Directory, and no other credential repository.  
 
@@ -79,6 +80,17 @@ Sometimes information needed about the user is not stored in Active Directory.  
     1. Provide a name and the rule text.  For instance the following rule would add an attribute to the outgoing assertion called `gfipm:2.0:user:EmployerORI` and would populate that attribute from the “Agency_ORI” table in SQL database:  
 `c:[Type == "http://schemas.microsoft.com/ws/2008/06/identity/claims/windowsaccountname"]`
  `=> issue(store = "My SQL Attribute Store", types = ("gfipm:2.0:user:EmployerORI"), query = "SELECT Agency_ORI FROM AD WHERE sAMAccountName = {0}", param = c.Value);`
+
+### Static or Hybrid Attributes
+
+Sometimes you will need to release an attribute that requires some static information appended.  To do this:
+1.	Under "Trust Relationships", open the “relying party trusts” and right-click on the name of your service provider.
+2.	Select “Edit claim rules”
+3.	Add Rule
+4.	Select “Send Claims Using Custom Rule”, Next
+5.	Provide a name and the rule text.  For instance the following rule would add an attribute to the outgoing assertion called “gfipm:2.0:user:FederationId” that always starts with `FEDERATION:IDP:AGENCY:USER` followed by the user’s  User Principal Name (UPN)
+`c:[Type == "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn"]`
+ `=> issue(Type = "gfipm:2.0:user:FederationId", Value = "FEDERATION:IDP:AGENCY:USER:" + c.Value);`
 
 
 
