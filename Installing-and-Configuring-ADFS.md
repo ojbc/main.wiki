@@ -4,6 +4,8 @@
   * [Add Attributes](#add-attributes)
   * [Add Relying Parties](#add-relying-parties)
   * [Add Claims Rules](#add-claims-rules)
+    + [From LDAP](#from-ldap)
+    + [From SQL Database](#from-sql-database)
 # Overview
 ADFS is a Microsoft Identity Provider, that implements SAML 2.0.  ADFS is proprietary in that it only interfaces with Active Directory, and no other credential repository.  
 
@@ -50,7 +52,7 @@ A "relying party" is synonymous for a "service provider".  It is a SAML entity t
 
 Claim rules tell ADFS what attributes to send to which relying party trust and how to populate those attributes. 
 
-_**From LDAP**_
+### From LDAP
 1.	Under "Trust Relationships", open the “relying party trusts” and right-click on the name of your service provider.
 2.	Select “Edit claim rules”
 3.	Add Rule
@@ -59,7 +61,7 @@ _**From LDAP**_
 6.	Under LDAP attribute, select (for example) “Given-Name” an under outgoing claim type select “GFIPM Given Name”. Add another that maps LDAP Surname to “GFIPM Sur Name”
 7.	Repeat step 6 for other attributes collected in Active Directory
 
-_**From SQL Database**_
+### From SQL Database
 
 Sometimes information needed about the user is not stored in Active Directory.  In this case, it is a proven and recommended practice to create a SQL database to store the additional information.  This document assumes the SQL database exists and will not go into detail of setting up the database.  From an ADFS perspective, you need to do the following:
 
