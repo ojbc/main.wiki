@@ -137,7 +137,9 @@ ADFS can use this certificate to encrypt the payload of a SAML token.  This cert
 
 ADFS requires a service account; this can be a standard service account or a group-managed service account.  
 
-# Hosts File
+## Hosts File
+
+When the ADFS proxy communicates with the ADFS server, it now assumes that the proxy server resolves to whatever the public DNS name is for the ADFS proxy, so the ADFS proxy needs to have an entry in its “hosts” file to map the DNS name to the IP address of the ADFS server on the internal network.  Since the hosts file is checked first, the proxy will resolve the DNS name to the ADFS internal IP address rather than to the proxy's external IP address.
 
 ## Exporting and Importing Rules
 
