@@ -1,7 +1,7 @@
 - [Overview](#Overview)
-- [Installation](#Installation)
-- [Configuration](#Configuration)
-  * [Attributes](#Attributes)
+- [Installation](#installation)
+- [Configuration](#configuration)
+  * [Add Attributes](#add-attributes)
     + [Sub-sub-heading](#sub-sub-heading)
 # Overview
 ADFS is a Microsoft Identity Provider, that implements SAML 2.0.  ADFS is proprietary in that it only interfaces with Active Directory, and no other credential repository.  
@@ -16,11 +16,11 @@ https://blogs.technet.microsoft.com/rmilne/2014/04/28/how-to-install-adfs-2012-r
 
 The first two steps are normally applicable to our projects. Step three focuses on integrating with Microsoft Office 365, which we may do at some point, but haven't yet.
 
-#Configuration
+# Configuration
 
 Once ADFS is installed, it is then time to configure ADFS to serve as a trusted identity provider.  These instructions assume you are in the ADFS snap-in.  To get there, go to the Server Manager (while on the ADFS server), click Tools and then choose ADFS Management.  
 
-## Attributes
+## Add Attributes
 
 When ADFS creates SAML assertion for a user, it can include “attributes” about the user. It is important that attributes are named consistently (i.e. GFIPM_ so relying parties know how to interpret the information.  This section explains how to establish the attribute name.  
 1. Right-click “Claim Descriptions” under “Service” and select “Add Claim Description”
