@@ -11,6 +11,7 @@
 - [Installation and Configuration Tips](#installation-and-configuration-tips)
   * [Certificates](#certificates)
   * [Service Account](#service-account)
+  * [Hosts File](#hosts-file)
   * [Exporting and Importing Rules](#exporting-and-importing-rules)
 - [Troubleshooting](#troubleshooting)
   * [HTTP 503 Error](#http-503-error)
@@ -135,6 +136,8 @@ ADFS can use this certificate to encrypt the payload of a SAML token.  This cert
 ## Service Account
 
 ADFS requires a service account; this can be a standard service account or a group-managed service account.  
+
+# Hosts File
 
 ## Exporting and Importing Rules
 
