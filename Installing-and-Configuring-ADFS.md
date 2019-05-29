@@ -22,3 +22,32 @@ When ADFS creates SAML assertion for a user, it can include “attributes” abo
 1. Give it a display name such “GFIPM Given Name” and the claim type should be something like `gfipm:2.0:user:GivenName`, or whatever the applicable GFIPM attribute name is. 
 1. Follow the previous two steps again to add additional attributes. You will map these in a later step.  
 
+### Adding Relying Parties
+
+A "relying party" is synonymous for a "service provider".  It is a SAML entity that ADFS trusts.  For every service or relying party that ADFS will trust, you must add a “relying party entry”.
+
+1.	Right-click on “Relying Party Trusts” under “Trust Relationships” and select “Add Relying Party Trust.
+2.	Click Start
+3.	Choose a method for importing the relying party’s SAML metadata.  For the purpose of this project, we chose the second option (import from a file)
+4.	Click Next
+5.	Provide a Display Name.  This should be descriptive of the relying party
+6.	Click Next
+7.	Choose whether to configure multi-factor authentication.  For this project we chose not to do so.
+8.	Click Next
+9.	Permit All Users
+10.	Click Next
+11.	Feel free to view details of the trust, or just click Next.
+12.	At this point you will see a new relying party trust entry
+
+
+### Adding Claims Rules
+
+Claim rules tell ADFS what attributes to send to which relying party trust and how to populate those attributes. 
+From LDAP
+1.	Under "Trust Relationships", open the “relying party trusts” and right-click on the name of your service provider.
+2.	Select “Edit claim rules”
+3.	Add Rule
+4.	Select “Send LDAP Attributes as Claims”, Next
+5.	Give the claim rule a name, something like “Send AD Details”
+6.	Under LDAP attribute, select (for example) “Given-Name” an under outgoing claim type select “GFIPM Given Name”. Add another that maps LDAP Surname to “GFIPM Sur Name”
+7.	Repeat step 6 for other attributes collected in Active Directory
