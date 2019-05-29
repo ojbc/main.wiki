@@ -150,4 +150,14 @@ To import rules, run a command like the following.  The “**TargetName**” is 
 
 # Troubleshooting
 ## HTTP 503 Error
-If users start seeing a HTTP 503 error, in the browser, when attempting to login, the issues is mostly related to an expired [Service Communications Certification](#service-communications-certificate) 
+If users start seeing a HTTP 503 error, in the browser, when attempting to login, the issues is mostly related to an expired [Service Communications Certification](#service-communications-certificate).  To resolve this, you must first update the ADFS server to use the new SSL certificate.  
+
+Open a Windows Powershell as Administrator and run ` Get-AdfsSslCertificate | fl ` to confirm that ADFS is still using an old certificate.  
+
+To change the certificate for ADFS simply run `Set-AdfsSslCertificate -Thumbprint=` where `Thumbprint` contains the identifier for the new certificate.  
+
+You will then need to place a copy of the new certificate on the ADFS proxy server, in the "local" certificate store.  After doing so, follow these steps:
+1. Open Web Application Proxy Configuration wizard
+2. Enter a federation service name, this must be the name that resolves to the internal ADFS server (this would align with the CN on the SSL cert)
+3. Provide log in credentials of an account with admin privileges on the ADFS server (not the proxy server)
+4. Select the new cert
