@@ -109,14 +109,24 @@ The URL in the [ADFS Installation](#adfs-installation) section of this document 
 
 # Installation and Configuration Tips
 
-**Administrator Privileges**
+##Administrator Privileges
 
 Since ADFS needs to communicate with Active Directory, when installing ADFS you will need the credentials for an account with Active Directory administrator privileges.  
 
-**Service Communication Certificate**
+## Certificates
+ADFS uses x.509 certificates to secure all ADFS-related communications.  These include:
 
-ADFS requires a service communication certificate to secure all communications with ADFS (see the “Certificates” section of this document for more details).  This should be a certificate issued by a trusted certificate authority; however, you can use a self-signed certificate if needed.  When this certificate is issued (whether self-signed or by a trusted certificate authority), this certificate must have an “Extended Key Usage” of Server Authentication (1.3.6.1.5.5.7.3.1).  
+### Service Communications Certificate
+
+ADFS uses this certificate to encrypt all client connectivity with the ADFS server.  For instance, when a user is redirected to the ADFS login page, this is the certificate that will secure that SSL certificate.   ADFS requires a service communication certificate to secure all communications with ADFS.  This should be a certificate issued by a trusted certificate authority; however, you can use a self-signed certificate if needed.  When this certificate is issued (whether self-signed or by a trusted certificate authority), this certificate must have an “Extended Key Usage” of Server Authentication (1.3.6.1.5.5.7.3.1).  
+
+### Token Signing Certificate 
+ADFS uses this certificate to sign the token (SAML Assertion) sent to the relying parties to prove that  trusted identity provider issues the token.  
+
+### Token-Decrypting Certificate 
+ADFS can use this certificate to encrypt the payload of a SAML token.  This certificate is is rarely used in practice since the SAML assertions are always sent over a secure SSL connection. 
 
 **Service Account**
 
 ADFS requires a service account; this can be a standard service account or a group-managed service account.  
+
