@@ -2,7 +2,8 @@
 - [Installation](#installation)
 - [Configuration](#configuration)
   * [Add Attributes](#add-attributes)
-    + [Sub-sub-heading](#sub-sub-heading)
+  * [Add Relying Parties](#add-relying-parties)
+  * [Add Claims Rules](#add-claims-rules)
 # Overview
 ADFS is a Microsoft Identity Provider, that implements SAML 2.0.  ADFS is proprietary in that it only interfaces with Active Directory, and no other credential repository.  
 
@@ -27,7 +28,7 @@ When ADFS creates SAML assertion for a user, it can include “attributes” abo
 1. Give it a display name such “GFIPM Given Name” and the claim type should be something like `gfipm:2.0:user:GivenName`, or whatever the applicable GFIPM attribute name is. 
 1. Follow the previous two steps again to add additional attributes. You will map these in a later step.  
 
-## Adding Relying Parties
+## Add Relying Parties
 
 A "relying party" is synonymous for a "service provider".  It is a SAML entity that ADFS trusts.  For every service or relying party that ADFS will trust, you must add a “relying party entry”.
 
@@ -45,7 +46,7 @@ A "relying party" is synonymous for a "service provider".  It is a SAML entity t
 12.	At this point you will see a new relying party trust entry
 
 
-## Adding Claims Rules
+## Add Claims Rules
 
 Claim rules tell ADFS what attributes to send to which relying party trust and how to populate those attributes. 
 
