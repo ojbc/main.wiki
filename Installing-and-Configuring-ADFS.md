@@ -8,6 +8,7 @@
     + [From SQL Database](#from-sql-database)
     + [Static or Hybrid Attributes](#static-or-hybrid-attributes)
 - [ADFS Proxy Configuration](#adfs-proxy-configuration)
+- [Installation and Configuration Tips](#installation-and-configuration-tips)
 # Overview
 ADFS is a Microsoft Identity Provider, that implements SAML 2.0.  ADFS is proprietary in that it only interfaces with Active Directory, and no other credential repository.  
 
@@ -106,3 +107,16 @@ The URL in the [ADFS Installation](#adfs-installation) section of this document 
 8.	Provide the SSL certificate.  This is the one that has been issued by a trusted certificate authority (CA)
 9.	Provide the “internal” URL.  This is the  URL where the ADFS service can be accessed.  The best idea is for the “internal” and “external” URLs to be exactly the same, otherwise you will likely experience configuration issues.
 
+# Installation and Configuration Tips
+
+**Administrator Privileges**
+
+Since ADFS needs to communicate with Active Directory, when installing ADFS you will need the credentials for an account with Active Directory administrator privileges.  
+
+**Service Communication Certificate**
+
+ADFS requires a service communication certificate to secure all communications with ADFS (see the “Certificates” section of this document for more details).  This should be a certificate issued by a trusted certificate authority; however, you can use a self-signed certificate if needed.  When this certificate is issued (whether self-signed or by a trusted certificate authority), this certificate must have an “Extended Key Usage” of Server Authentication (1.3.6.1.5.5.7.3.1).  
+
+**Service Account**
+
+ADFS requires a service account; this can be a standard service account or a group-managed service account.  
