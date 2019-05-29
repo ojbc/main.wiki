@@ -43,7 +43,8 @@ A "relying party" is synonymous for a "service provider".  It is a SAML entity t
 ### Adding Claims Rules
 
 Claim rules tell ADFS what attributes to send to which relying party trust and how to populate those attributes. 
-From LDAP
+
+_**From LDAP**_
 1.	Under "Trust Relationships", open the “relying party trusts” and right-click on the name of your service provider.
 2.	Select “Edit claim rules”
 3.	Add Rule
@@ -51,3 +52,25 @@ From LDAP
 5.	Give the claim rule a name, something like “Send AD Details”
 6.	Under LDAP attribute, select (for example) “Given-Name” an under outgoing claim type select “GFIPM Given Name”. Add another that maps LDAP Surname to “GFIPM Sur Name”
 7.	Repeat step 6 for other attributes collected in Active Directory
+
+_**From SQL Database**_
+
+Sometimes information needed about the user is not stored in Active Directory.  In this case, it is a proven and recommended practice to create a SQL database to store the additional information.  This document assumes the SQL database exists and will not go into detail of setting up the database.  From an ADFS perspective, you need to do the following:
+
+1. Setup a SQL attribute store:
+    1. Under “Trust Relationships” right-click on “Attribute Stores” and select “Add Attribute Store”
+    1. Provide a display name
+    1. Select  “SQL” from the dropdown
+    1. Enter a connection string.  For example: `Server=SERVERNAME\SQLEXPRESS;Database=DATABASE_NAME;Integrated Security=True`
+
+1. Add SQL-based claim rules to a relying party:
+    1. Under "Trust Relationships", open the “relying party trusts” and right-click on the name of your service provider.
+    1. Select “Edit claim rules”
+    1. Add Rule
+    1. Select “Send Claims Using Custom Rule”, Next
+    1. Provide a name and the rule text.  For instance the following rule would add an attribute to the outgoing assertion called `gfipm:2.0:user:EmployerORI` and would populate that attribute from the “Agency_ORI” table in SQL database:  
+`c:[Type == "http://schemas.microsoft.com/ws/2008/06/identity/claims/windowsaccountname"]`
+ `=> issue(store = "My SQL Attribute Store", types = ("gfipm:2.0:user:EmployerORI"), query = "SELECT Agency_ORI FROM AD WHERE sAMAccountName = {0}", param = c.Value);`
+
+
+
