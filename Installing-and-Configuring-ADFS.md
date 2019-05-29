@@ -7,6 +7,7 @@
     + [From LDAP](#from-ldap)
     + [From SQL Database](#from-sql-database)
     + [Static or Hybrid Attributes](#static-or-hybrid-attributes)
+- [ADFS Proxy Configuration](#adfs-proxy-configuration)
 # Overview
 ADFS is a Microsoft Identity Provider, that implements SAML 2.0.  ADFS is proprietary in that it only interfaces with Active Directory, and no other credential repository.  
 
@@ -92,5 +93,16 @@ Sometimes you will need to release an attribute that requires some static inform
 `c:[Type == "http://schemas.xmlsoap.org/ws/2005/05/identity/claims/upn"]`
  `=> issue(Type = "gfipm:2.0:user:FederationId", Value = "FEDERATION:IDP:AGENCY:USER:" + c.Value);`
 
+# ADFS Proxy Configuration
+The URL in the [ADFS Installation](#adfs-installation) section of this document explains how to setup the ADFS proxy, which is fairly straightforward.  The only step not covered by that link is the need to “Publish” the proxy.  To do this, you must follow these steps:
 
+1.	Open “Server Manager
+2.	Select “Remote Access Management” under “Tools”
+3.	Select “Publish” under “General
+4.	Click Next
+5.	Choose “Pass-Through”
+6.	Provide a Name to identify the proxy rule
+7.	Provide the “external” URL.  This is the URL that users will actually enter in a web browser
+8.	Provide the SSL certificate.  This is the one that has been issued by a trusted certificate authority (CA)
+9.	Provide the “internal” URL.  This is the  URL where the ADFS service can be accessed.  The best idea is for the “internal” and “external” URLs to be exactly the same, otherwise you will likely experience configuration issues.
 
