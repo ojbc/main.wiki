@@ -150,3 +150,4 @@ To import rules, run a command like the following.  The “**TargetName**” is 
 
 # Troubleshooting
 ## HTTP 503 Error
+If users start seeing a HTTP 503 error, in the browser, when attempting to login, the issues is mostly related to an expired [Service Communications Certification](#service-communications-certificate) 
