@@ -1,6 +1,6 @@
 - [Overview](#Overview)
-- [Installation](#installation)
-- [Configuration](#configuration)
+- [ADFS Installation](#adfs-installation)
+- [ADFS Configuration](#adfs-configuration)
   * [Add Attributes](#add-attributes)
   * [Add Relying Parties](#add-relying-parties)
   * [Add Claims Rules](#add-claims-rules)
@@ -12,7 +12,7 @@ ADFS is a Microsoft Identity Provider, that implements SAML 2.0.  ADFS is propri
 
 When allowing users to authenticate on the internet, that means ADFS must be exposed on the internet.  In this scenario, it is a best-practice to keep ADFS behind the firewall and deploy an "ADFS proxy" in the DMZ.  The ADFS proxy securely communicates with the ADFS server for purposes of authenticating users.  
 
-# Installation
+# ADFS Installation
 
 There are many great articles and blogs on the web that explain how to install ADFS 3.0 so this article will not go into great detail about how to conduct the initial installation.  For example, here is a good three-part series that explains how to installed ADFS 3.0: 
 
@@ -20,7 +20,7 @@ https://blogs.technet.microsoft.com/rmilne/2014/04/28/how-to-install-adfs-2012-r
 
 The first two steps are normally applicable to our projects. Step three focuses on integrating with Microsoft Office 365, which we may do at some point, but haven't yet.
 
-# Configuration
+# ADFS Configuration
 
 Once ADFS is installed, it is then time to configure ADFS to serve as a trusted identity provider.  These instructions assume you are in the ADFS snap-in.  To get there, go to the Server Manager (while on the ADFS server), click Tools and then choose ADFS Management.  
 
