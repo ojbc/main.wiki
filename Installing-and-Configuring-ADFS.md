@@ -9,6 +9,9 @@
     + [Static or Hybrid Attributes](#static-or-hybrid-attributes)
 - [ADFS Proxy Configuration](#adfs-proxy-configuration)
 - [Installation and Configuration Tips](#installation-and-configuration-tips)
+  * [Certificates](#certificates)
+  * [Service Account](#service-account)
+  * [Exporting and Importing Rules](#exporting-and-importing-rules)
 # Overview
 ADFS is a Microsoft Identity Provider, that implements SAML 2.0.  ADFS is proprietary in that it only interfaces with Active Directory, and no other credential repository.  
 
