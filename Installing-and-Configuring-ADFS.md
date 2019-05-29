@@ -1,12 +1,12 @@
 - [Overview](#Overview)
-- [ADFS 3.0 Installation](#ADFS%203.0%20Installation)
+- [Installation](#Installation)
 
 # Overview
 ADFS is a Microsoft Identity Provider, that implements SAML 2.0.  ADFS is proprietary in that it only interfaces with Active Directory, and no other credential repository.  
 
 When allowing users to authenticate on the internet, that means ADFS must be exposed on the internet.  In this scenario, it is a best-practice to keep ADFS behind the firewall and deploy an "ADFS proxy" in the DMZ.  The ADFS proxy securely communicates with the ADFS server for purposes of authenticating users.  
 
-# ADFS 3.0 Installation
+# Installation
 
 There are many great articles and blogs on the web that explain how to install ADFS 3.0 so this article will not go into great detail about how to conduct the initial installation.  For example, here is a good three-part series that explains how to installed ADFS 3.0: 
 
