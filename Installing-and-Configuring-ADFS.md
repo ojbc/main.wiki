@@ -162,7 +162,7 @@ Open a Windows Powershell as Administrator and run ` Get-AdfsSslCertificate | fl
 To change the certificate for ADFS simply run `Set-AdfsSslCertificate -Thumbprint=` where `Thumbprint` contains the identifier for the new certificate.  
 
 You will then need to place a copy of the new certificate on the ADFS proxy server, in the "local" certificate store.  After doing so, follow these steps:
-1. Open Web Application Proxy Configuration wizard
+1. Open Web Application Proxy Configuration wizard (from the "Server Manager" click "Tools" then "Remote Access Management".  Click "Web Application Proxy" in the upper-left corner of the Remote Access Management Console.   
 2. Enter a federation service name, this must be the name that resolves to the internal ADFS server (this would align with the CN on the SSL cert)
 3. Provide log in credentials of an account with admin privileges on the ADFS server (not the proxy server)
 4. Select the new cert
