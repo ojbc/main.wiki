@@ -155,7 +155,7 @@ To import rules, run a command like the following.  The “**TargetName**” is 
 
 # Troubleshooting
 ## HTTP 503 Error
-If users start seeing a HTTP 503 error, in the browser, when attempting to login, the issues is mostly related to an expired [Service Communications Certification](#service-communications-certificate).  To resolve this, you must first update the ADFS server to use the new SSL certificate.  
+If users start seeing a HTTP 503 error, in the browser, when attempting to login, the issues is mostly related to an expired [Service Communications Certificate](#service-communications-certificate).  To resolve this, you must first update the ADFS server to use the new SSL certificate.  
 
 Open a Windows Powershell as Administrator and run ` Get-AdfsSslCertificate | fl ` to confirm that ADFS is still using an old certificate.  
 
