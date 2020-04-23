@@ -1,7 +1,9 @@
 ## Instructions to run the portal locally (Docker)
 
-### In the Docker repo on github, run the docker-compose file:
+### The docker-compose file for the query portal is located in the "docker" repository on github:
+https://github.com/ojbc/docker/blob/master/demostate-portal-compose.yaml
 
+### Run the docker-compose file locally:
 docker-compose -f demostate-portal-compose.yaml up -d
 
 ### navigate to:
