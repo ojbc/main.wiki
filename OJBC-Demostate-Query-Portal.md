@@ -1,6 +1,7 @@
 ## Instructions to run the portal locally (Docker)
 
-In the Docker repo on github, run the docker-compose file: docker-compose -f demostate-portal-compose.yaml up -d
+In the Docker repo on github, run the docker-compose file:
+docker-compose -f demostate-portal-compose.yaml up -d
 
 navigate to: https://localhost/ojb-web-portal/
 
