@@ -11,7 +11,7 @@ Modify the version of the bundle at the top and change the "bundle" configuratio
 
 Update the version ranges of the OJB shared common bundles.
 
-Next include these Spring Boot Dependencies before your <dependencies> tag:
+Next include these Spring Boot Dependencies before your `<dependencies>` tag:
        `<dependencyManagement>`
 	  `<dependencies>`
 	    `<dependency>`
@@ -122,16 +122,17 @@ Common Dependencies to Modify:
 
 Delete all versions in dependencies where there is a yellow error, and delete the log4j dependency.
 
-Under the <plugins> tab include this block:
-<plugin>
+Under the `<plugins>` tab include this block:
+`<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-war-plugin</artifactId>
 				<version>3.2.2</version>
 				<configuration>
 					<failOnMissingWebXml>false</failOnMissingWebXml>
 				</configuration>
-	  		</plugin>
+	  		</plugin>`
 
-As well as <finalName>${artifactId}</finalName>
+
+As well as `<finalName>${artifactId}</finalName>`
 
 
