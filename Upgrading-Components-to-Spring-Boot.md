@@ -136,3 +136,54 @@ Under the `<plugins>` tab include this block:
 As well as `<finalName>${artifactId}</finalName>`
 
 
+Step 2: Create an Application.java class
+
+In src/main/java create an Application.java class (typically named after the bundle being upgraded) and include these annotations to the class where package path is the package location:
+
+`@SpringBootApplication(exclude= {DataSourceAutoConfiguration.class, `
+		`HibernateJpaAutoConfiguration.class})`
+`@ComponentScan({"PACKAGE_PATH"})`
+`@ImportResource(value = {"classpath:META-INF/spring/camel-context.xml", `
+		`"classpath:META-INF/spring/cxf-endpoints.xml", `
+		`"classpath:META-INF/spring/beans.xml", `
+		`"classpath:META-INF/spring/dev-beans.xml"})`
+
+And modify the main method to this where CLASS_NAME is the name of the class:
+
+`public static void main(String[] args) {
+        SpringApplication.run(CLASS_NAME.class, args);
+    }`
+
+If you are working on an intermediary component, you may require an additional Properties.class class within src/main/java. If that is the case the class definition would look like this:
+
+`@Autowired
+ PROPERTIES_CLASS adapterProperties; 
+    /**
+     * A main method to start this application.
+     */
+    public static void main(String[] args) {
+        SpringApplication.run(CLASS_NAME.class, args);
+    }`
+
+The Properties.class file would look like this:
+
+`@Component
+@ConfigurationProperties(prefix = "PREFIX_NAME")
+public class CLASS_NAME {
+	private String dbAuditLog = "false";
+
+	public String getDbAuditLog() {
+		return dbAuditLog;
+	}
+
+	public void setDbAuditLog(String dbAuditLog) {
+		this.dbAuditLog = dbAuditLog;
+	} 
+}`
+
+Then Ctrl-Shift-O (if in Eclipse) to import all the proper libraries needed.
+
+Step 3: Create a beans.xml file from the existing camel-context.xml file.
+
+
+
