@@ -187,6 +187,10 @@ Step 3: Create a beans.xml file from the existing camel-context.xml file.
 
 Copy all of the nodes with the tag <bean> from the camel-context.xml file and place them in the beans.xml. 
 
+If the bundle is an intermediary add this bean: 
+
+<bean id="groupedExchangeAggregationStrategy" class="org.apache.camel.processor.aggregate.GroupedExchangeAggregationStrategy" />
+
 Step 4: Create an application.properties and an application-dev.properties file. 
 
 Within application.properties put this one command:
@@ -197,5 +201,38 @@ Within application-dev.properties, copy the info in the PROJECT_NAME.cfg file in
 
 Step 5: Fix existing JUnit Tests.
 
+In any test where there is an instance of camel-context being run, have these annotations preface your class declaration:
 
+- @CamelSpringBootTest
+- @SpringBootTest(classes=CLASS_NAME.class)
+- @ActiveProfiles("dev")
+- @DirtiesContext(classMode = ClassMode.AFTER_EACH_TEST_METHOD)
+- @UseAdviceWith
 
+Then a simple Ctrl-Shift-O should resolve any import errors.
+
+Additionally make sure to delete the existing @Test annotation import and replace it with the Jupiter version, otherwise it is possible some of the JUnit tests may not run properly.
+
+Lastly, change any existing adviceWith() method calls to follow this syntax:
+
+AdviceWith.adviceWith(context, ROUTE_NAME, route -> { route.METHOD_CALL; });
+
+Step 6: Modify the camel-context.xml file
+
+Replace any tag with the parameter "headerName" to just "name".
+Replace any method tag with the parameter "bean" to just "ref".
+Replace any "property." to "exchangeProperty.". 
+
+For intermediaries: 
+Replace "groupExchanges="true" with "strategyRef="groupedExchangeAggregationStrategy".
+Replace "completionTime" and "completionSize" with "completionTimeExpression" and "completionSizeExpression", respectively.
+
+(Additional Step Only for Intermediaries): Create a dev-beans.xml file from the existing extensible-beans.xml file.
+
+Modify the top header by adding the parameter profile="dev".
+
+Modify the existing bean declaration by removing the external constructor-arg tags and put the id of the most external bean within the second most external bean declaration. Similarly if there are any <util-map> declarations.
+
+Step 8: Run the JUnit tests to ensure there are no errors.
+
+It is possible that there may need to be more work on the AdviceWith methods, this is very situational but generally if there is any mocking the method interceptSendToEndpoint() will typically not work, the method weaveById will serve that purpose for static mocking. 
