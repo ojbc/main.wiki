@@ -213,7 +213,7 @@ Then a simple Ctrl-Shift-O should resolve any import errors.
 
 Additionally make sure to delete the existing @Test annotation import and replace it with the Jupiter version, otherwise it is possible some of the JUnit tests may not run properly.
 
-Lastly, change any existing adviceWith() method calls to follow this syntax:
+Lastly, change any existing adviceWith() method calls to follow this syntax using a lambda expression:
 
 AdviceWith.adviceWith(context, ROUTE_NAME, route -> { route.METHOD_CALL; });
 
@@ -231,7 +231,7 @@ Replace "completionTime" and "completionSize" with "completionTimeExpression" an
 
 Modify the top header by adding the parameter profile="dev".
 
-Modify the existing bean declaration by removing the external constructor-arg tags and put the id of the most external bean within the second most external bean declaration. Similarly if there are any <util-map> declarations.
+Modify the existing bean declaration by removing the external constructor-arg tags and put the id of the most external bean within the second most external bean declaration. Similarly if there are any `<util-map>` declarations.
 
 Step 8: Run the JUnit tests to ensure there are no errors.
 
