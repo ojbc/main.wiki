@@ -204,7 +204,7 @@ Step 5: Fix existing JUnit Tests.
 In any test where there is an instance of camel-context being run, have these annotations preface your class declaration:
 
 - @CamelSpringBootTest
-- @SpringBootTest(classes=CLASS_NAME.class)
+- @SpringBootTest(classes=APPLICATION_CLASS_NAME.class)
 - @ActiveProfiles("dev")
 - @DirtiesContext(classMode = ClassMode.AFTER_EACH_TEST_METHOD)
 - @UseAdviceWith
