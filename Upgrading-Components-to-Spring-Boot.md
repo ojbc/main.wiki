@@ -114,6 +114,14 @@ As well as:
 	        <scope>test</scope>
 	    </dependency>
 
+As well as: 
+
+` <dependency>
+	        <groupId>org.apache.cxf</groupId>
+	        <artifactId>cxf-spring-boot-starter-jaxws</artifactId>
+	        <version>${cxf-boot-starter-version}</version>
+	    </dependency>`
+
 Common Dependencies to Modify:
 - camel-quartz2 to camel-quartz
 - camel-http4 to camel-http
@@ -193,9 +201,10 @@ If the bundle is an intermediary add this bean:
 
 Step 4: Create an application.properties and an application-dev.properties file. 
 
-Within application.properties put this one command:
+Within application.properties put these commands:
 
 spring.main.allow-bean-definition-overriding=true
+cxf.path=/OJB
 
 Within application-dev.properties, copy the info in the PROJECT_NAME.cfg file into that file exactly the same as it is present within the config file.
 
@@ -233,6 +242,12 @@ Modify the top header by adding the parameter profile="dev".
 
 Modify the existing bean declaration by removing the external constructor-arg tags and put the id of the most external bean within the second most external bean declaration. Similarly if there are any `<util-map>` declarations.
 
-Step 8: Run the JUnit tests to ensure there are no errors.
+Step 8: Modify dao.xml (if it exists):
+
+Replace "maxActive" in dataSource to "maxTotal".
+
+Step 9: Remove CXF Endpoints Inbound ClientAuthHttpSettings.
+
+Step 10: Run the JUnit tests to ensure there are no errors.
 
 It is possible that there may need to be more work on the AdviceWith methods, this is very situational but generally if there is any mocking the method interceptSendToEndpoint() will typically not work, the method weaveById will serve that purpose for static mocking. 
