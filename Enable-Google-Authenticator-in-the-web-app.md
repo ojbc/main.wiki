@@ -30,3 +30,9 @@
 					request.getRequestDispatcher("/code/qrCode/" + userEmail)
 						.forward(request, response);
 				}
+
+5. Add a Controller to present the QR code page and input form page.  The controller have the methods to generate the QR image and validate the key from the input form as well.  The class is `org.ojbc.web.portal.totp.CodeController`
+
+6. The qrCode.html and totpInputForm.html in the folder src/main/resources/templates/otp shows the qrCode and takes the user input of the authenticator code.  
+
+7. All the ojbc common dependences are under our public main repo's camel3 branch. https://github.com/ojbc/main/tree/camel3/shared
