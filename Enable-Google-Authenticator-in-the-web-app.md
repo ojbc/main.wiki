@@ -1,4 +1,4 @@
-1. In the pom.xml,  add the needed tendencies 
+1. In the pom.xml,  add the needed dependencies 
  <!-- google authenticator QR code -->
     <dependency>
        <groupId>com.warrenstrange</groupId>
