@@ -19,10 +19,11 @@
 2. Add the TOTP services that have the required methods 
 * public Integer saveTotpUser(TotpUser totpUser);
 * public TotpUser getTotpUserByUserName(String userName);
-The above 2 are required.  The following 2 are used to manage the TOTP users in the portal App. 
+> The above 2 are required.  The following 2 are used to manage the TOTP users in the portal App. 
 * public Integer deleteTotpUserByUserName(String userName);
 * public List<TotpUser> getAllTotpUsers();
 
-  The implementations can be find in [TotpUserService](https://github.com/ojbc/main/blob/0c086153698662ad6db593f6f7893194479cd55d/web/ojb-web-portal/src/main/java/org/ojbc/web/portal/totp/TotpUserRestService.java)
-  The [TotpUserController](https://github.com/ojbc/main/blob/0c086153698662ad6db593f6f7893194479cd55d/web/ojb-web-portal/src/main/java/org/ojbc/web/portal/totp/TotpUserController.java) contains the methods to show TOTP user lists and to delete the TOTP user from the TOTP user list. 
-  The 
+**Add a new package in the portal to handle the TOTP requests from the GUID and calling the rest service to Create/Validate/Query/Delete TOTP users**. https://github.com/ojbc/main/tree/0c086153698662ad6db593f6f7893194479cd55d/web/ojb-web-portal/src/main/java/org/ojbc/web/portal/totp
+  1. The implementations can be find in [TotpUserService](https://github.com/ojbc/main/blob/0c086153698662ad6db593f6f7893194479cd55d/web/ojb-web-portal/src/main/java/org/ojbc/web/portal/totp/TotpUserRestService.java)
+  2. The [TotpUserController](https://github.com/ojbc/main/blob/0c086153698662ad6db593f6f7893194479cd55d/web/ojb-web-portal/src/main/java/org/ojbc/web/portal/totp/TotpUserController.java) contains the methods to show TOTP user lists and to delete the TOTP user from the TOTP user list. 
+  3. The [CustomGoogleAuthenticatorConfig](https://github.com/ojbc/main/blob/0c086153698662ad6db593f6f7893194479cd55d/web/ojb-web-portal/src/main/java/org/ojbc/web/portal/totp/CustomGoogleAuthenticatorConfig.java) and the [CredentialRepository](https://github.com/ojbc/main/blob/0c086153698662ad6db593f6f7893194479cd55d/web/ojb-web-portal/src/main/java/org/ojbc/web/portal/totp/CredentialRepository.java) are the basic implementation and custom configurations for the gAuth functionalities.  
