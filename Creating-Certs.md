@@ -1,6 +1,6 @@
 
 1) Create private key  
-    openssl genrsa -out MyPrivateKey.key 2048
+    openssl genrsa -out MyPrivateKey.key 4096
 
 2) From private key, self-sign cert  
     openssl req -key MyPrivateKey.key -new -x509 -days 3650 -out Connector.cer (answer all questions with values appropriate for client machine)  
