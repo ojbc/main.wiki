@@ -69,8 +69,9 @@ cp /etc/letsencrypt/live/nibrs.search.org/privkey.pem /opt/certs/letsencrypt/pri
 docker restart nibrs-httpd-proxy
 ```
 
-```
 HI NIBRS:
+
+```
 #!/bin/sh
 
 cp /etc/letsencrypt/live/hawaii.nibrs.search.org/fullchain.pem /opt/ojbc/certs/letsencrypt/fullchain.pem
