@@ -1,3 +1,36 @@
+Before following these steps, ensure that your OpenSSL version is up to date and **NOT** using LibreSSL, this is to ensure you are generating v3 certificates.
+
+Follow these steps to do so:
+
+1) Update homebrew/install OpenSSL using these commands
+
+```
+brew update
+brew install openssl
+brew link --force openssl
+```
+
+2. Modify $PATH variable in ~/.zshrc
+
+If .zshrc does not exist use this to create it:
+
+```
+touch ~/.zshrc
+```
+
+Then put this line in the file to set the proper OpenSSL path using a command line text editor of choice:
+
+```
+export PATH="/usr/local/opt/{MOST_RECENT_OPENSSL_VERSION_FOLDER}/bin:$PATH"
+```
+
+3. Check that it worked using this command:
+
+openssl version
+
+If this worked, following the commands below to create the certificates
+
+--------------------------------------------------
 
 1) Create private key  
     openssl genrsa -out MyPrivateKey.key 4096
