@@ -44,7 +44,17 @@ becomes
 <version>6.0.0</version>
 ```
 
-Additionally, there a few things to remove from this file, remove the following if it is present anywhere in the pom.xml file:
+Add this dependency and version definition if it is not present:
+
+```
+<dependency>
+   <groupId>joda-time</groupId>
+   <artifactId>joda-time</artifactId>
+   <version>${joda.time.version}</version>
+</dependency>
+```
+
+There a few things to remove from this file if they are present as well, remove the following if it is present anywhere in the pom.xml file:
 
 ```
 Versions:
