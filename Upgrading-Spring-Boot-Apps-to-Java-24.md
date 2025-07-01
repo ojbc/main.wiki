@@ -54,6 +54,22 @@ Add this dependency and version definition if it is not present:
 </dependency>
 ```
 
+If there is a dependencyManagement portion of the pom.xml present, add only the dependency portion of this under it. Otherwise, add this whole code snippet:
+
+```
+        <dependencyManagement>
+		<dependencies>
+			<dependency>
+				<groupId>org.junit</groupId>
+				<artifactId>junit-bom</artifactId>
+				<version>5.13.2</version>
+				<type>pom</type>
+				<scope>import</scope>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
+```
+
 There a few things to remove from this file if they are present as well, remove the following if it is present anywhere in the pom.xml file:
 
 ```
@@ -84,4 +100,131 @@ Plugins:
         </instructions>
     </configuration>
 </plugin>
+```
+
+There are also a few dependencies that can be found that need to have their groupId and/or their packageId changed, below is the following that is documented thus far:
+```
+		<dependency>
+			<groupId>org.codehaus.woodstox</groupId>
+			<artifactId>woodstox-core-asl</artifactId>
+			<version>4.4.1</version>
+		</dependency>
+
+becomes
+		<dependency>
+			<groupId>com.fasterxml.woodstox</groupId>
+			<artifactId>woodstox-core</artifactId>
+			<version>7.1.1</version>
+		</dependency>
+
+
+		<dependency>
+			<groupId>org.apache.httpcomponents</groupId>
+			<artifactId>httpclient</artifactId>
+			<version>${httpcomponents.version}</version>
+		</dependency>
+becomes
+		<dependency>
+			<groupId>org.apache.httpcomponents.client5</groupId>
+			<artifactId>httpclient5</artifactId>
+			<version>${httpcomponents.version}</version>
+		</dependency>
+
+		<dependency>
+			<groupId>xmlunit</groupId>
+			<artifactId>xmlunit</artifactId>
+			<version>${xmlunit.version}</version>
+			<scope>test</scope>
+		</dependency>
+becomes
+		<dependency>
+			<groupId>org.xmlunit</groupId>
+			<artifactId>xmlunit-legacy</artifactId>
+			<version>${xmlunit.version}</version>
+			<scope>test</scope>
+		</dependency>
+```
+
+After this is done. Update the Maven project (On Eclipse this is done by right clicking on the root directory of the project, then going Maven -> Update Project...)
+
+# Step 2: Organize imports on Java classes.
+
+After updating the Java classes, it is expected there will be a decent amount of classes on your IDE showing errors. To fix this, first make sure all of the imports are updated. On Mac Eclipse, this can be done with the command CMD->Shift->O (Letter not number 0).
+
+# Step 3: Run a Maven Install on the project.
+
+Through Maven Install it is also configured to automatically run the JUnit tests. If those tests fail, it indicates that there is additional refactoring to be done. 
+
+Below will have some project specific changes that have to get made, if the error is not included here it may require additional research. 
+
+Otherwise, if the Maven Install is successful, the project should then be good for the time being!
+
+# Additional Dependency Specific Steps
+
+## httpclient5
+
+There are quite a few changes to make if this dependency is present and used. 
+
+Here are what is documented thus far:
+- Change HttpClient import to CloseableHttpClient
+- Change any instance of an Http REST call class (i.e. HttpPost) that uses the method _setEntity_ to use this declaration:
+
+```
+post.setEntity(new StringEntity(payload, ContentType.DEFAULT_TEXT));
+```
+
+- If the HttpClient object calls the _execute_ method add/modify the following:
+
+``` 
+HttpResponse response = client.execute(post);
+
+to
+
+BasicHttpClientResponseHandler responseHandler = new BasicHttpClientResponseHandler();
+String response = client.execute(post, responseHandler);
+```
+- If there is an SSL Context Builder used for keystore/truststore configuration and uses the _loadTrustMaterial_, add a _null_ parameter to the method call:
+
+```
+sslContextBuilder.loadTrustMaterial(truststore, null);
+```
+
+- If there is an SSLConnectionSocketFactory object declared, change it to use the following:
+
+```
+For example:
+
+SSLConnectionSocketFactory socketFactory = new SSLConnectionSocketFactory(sslContext,new AllowAllHostnameVerifier());
+		
+HttpClient httpClient = HttpClients.custom().setSSLSocketFactory(socketFactory).build();
+
+becomes:
+
+DefaultClientTlsStrategy socketFactory = new DefaultClientTlsStrategy(sslContext, NoopHostnameVerifier.INSTANCE);Add commentMore actions
+		
+PoolingHttpClientConnectionManagerBuilder connectionManagerBuilder = PoolingHttpClientConnectionManagerBuilderAdd commentMore actions
+				.create().setTlsSocketStrategy(socketFactory);
+
+CloseableHttpClient httpClient = HttpClients.custom().setConnectionManager(connectionManagerBuilder.build())
+				.build();
+
+```
+
+- In JUnit tests, _LocalTestServer_ becomes _ClassicTestServer_
+- Methods to get hostname/port from a test server are changed to the below:
+```
+String host = server.getInetAddress().getHostName();
+int port = server.getPort();
+```
+
+## Joda Date Time
+
+If there are any complaints about Joda Date Time not being declared, it must be converted from a Java DateTime object to a Joda DateTime object. There are many variables at play for this but as an example this is how to convert a Java Instant object to a Joda Date Time object:
+
+```
+validFrom = assertion.getSaml2().getConditions().getNotBefore();
+
+becomes
+
+validFrom = new DateTime(assertion.getSaml2().getConditions().getNotBefore().toEpochMilli(), DateTimeZone.getDefault());
 ```
