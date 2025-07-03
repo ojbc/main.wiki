@@ -27,6 +27,8 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 - jakarta.mail.version: 2.0.1
 - joda.time.version: 2.14.0
 - ojb-common-version: [6.0.0,)
+- ojb-camel-common-version: [4.0.0,)
+- camel-version: 4.12.0
 
 # Step 1: Update the pom.xml
 
