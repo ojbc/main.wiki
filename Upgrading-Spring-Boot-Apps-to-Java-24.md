@@ -20,7 +20,9 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 - commons.text.version: 1.13.1
 - wss4j-version: 4.0.0
 - apache-commons-codec-version: 1.18.0
+- camel-version: 4.12.0
 - cxf-version: 4.1.2
+- dom4j-version: 2.2.0
 - httpcomponents.version: 5.5
 - saxon-version: 12.7
 - xmlunit.version: 2.10.3
@@ -28,7 +30,9 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 - joda.time.version: 2.14.0
 - ojb-common-version: [6.0.0,)
 - ojb-camel-common-version: [4.0.0,)
-- camel-version: 4.12.0
+- ojb-valcour-common-version: [3.0.0,)
+- ojb-resources-common-version: [3.0.0,)
+
 
 # Step 1: Update the pom.xml
 
