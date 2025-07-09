@@ -5,8 +5,9 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 # Current Version Numbers for Dependencies
 
 - spring-boot-version: 3.5.3
-- spring-web: 6.1.2
+- spring-web: 6.2.8
 - java-version: 24
+- h2database-version: 2.3.232
 - log4j-version: 2.24.3
 - junit-jupiter-engine-version: 5.13.2
 - junit-vintage-engine-version: 5.13.2
@@ -89,8 +90,14 @@ Dependencies:
 <dependency>
     <groupId>org.apache.felix</groupId>
     <artifactId>org.osgi.core</artifactId>
-    <version>${osgi-core-version}</version>Add commentMore actions
+    <version>${osgi-core-version}</version>
     <scope>provided</scope>
+</dependency>
+
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-undertow</artifactId>
+    <version>${spring-version}</version>
 </dependency>
 
 Plugins:
@@ -233,4 +240,55 @@ validFrom = assertion.getSaml2().getConditions().getNotBefore();
 becomes
 
 validFrom = new DateTime(assertion.getSaml2().getConditions().getNotBefore().toEpochMilli(), DateTimeZone.getDefault());
+```
+
+## xml file updates
+
+If there are any errors regarding Bean construction, CxfHeaderFilterStrategy, AllowAllHostnameVerifier, or .xml files, we need to update the xml files in src/main/resources/META-INF and src/test/resources/META-INF.
+
+```
+http://www.springframework.org/schema/util/spring-util-3.0.xsd
+
+becomes
+
+http://www.springframework.org/schema/util/spring-util.xsd
+```
+
+```
+http://camel.apache.org/schema/spring/camel-spring.xsd
+
+becomes
+
+http://camel.apache.org/schema/spring/camel-spring-4.12.0.xsd
+
+```
+<bean class="org.apache.http.conn.ssl.AllowAllHostnameVerifier"/>
+
+becomes
+
+<bean class="org.apache.cxf.transport.https.AllowAllHostnameVerifier"/>
+```
+
+```
+xmlns:cxf="http://camel.apache.org/schema/cxf"
+
+becomes
+
+xmlns:cxf="http://camel.apache.org/schema/cxf/jaxws"
+```
+
+```
+http://camel.apache.org/schema/cxf http://camel.apache.org/schema/cxf/camel-cxf.xsd
+
+becomes
+
+http://camel.apache.org/schema/cxf/jaxws http://camel.apache.org/schema/cxf/jaxws/camel-cxf-spring-soap-4.12.0-spring.xsd
+```
+
+```
+<bean id="dropAllMessageHeadersStrategy" class="org.apache.camel.component.cxf.common.header.CxfHeaderFilterStrategy">
+
+becomes
+
+<bean id="dropAllMessageHeadersStrategy" class="org.apache.camel.component.cxf.transport.header.CxfHeaderFilterStrategy">
 ```
