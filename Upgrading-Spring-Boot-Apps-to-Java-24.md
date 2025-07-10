@@ -8,7 +8,7 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 - spring-web: 6.2.8
 - java-version: 24
 - h2database-version: 2.3.232
-- log4j-version: 2.24.3
+- log4j-version: 2.25.0
 - junit-jupiter-engine-version: 5.13.2
 - junit-vintage-engine-version: 5.13.2
 - junit-platform-launcher-version: 1.13.2
