@@ -16,9 +16,12 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 - commons-dbcp2-version: 2.13.0
 - maven-compiler-plugin: 3.14.0
 - maven-bundle-plugin: 6.0.0
+- maven-surefire-plugin: 3.5.3
 - slf4j-version: 2.24.3
 - commons.lang3.version: 3.17.0
 - commons.text.version: 1.13.1
+- commons-io-version: 2.19.0
+- xmlunit-version: 2.10.3
 - wss4j-version: 4.0.0
 - apache-commons-codec-version: 1.18.0
 - camel-version: 4.12.0
