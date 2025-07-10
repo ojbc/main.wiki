@@ -8,12 +8,14 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 - spring-web: 6.2.8
 - java-version: 24
 - h2database-version: 2.3.232
+- mysql-connector-version:
 - log4j-version: 2.25.0
 - junit-jupiter-engine-version: 5.13.2
 - junit-vintage-engine-version: 5.13.2
-- junit-platform-launcher-version: 1.13.2
+- junit-platform-launcher-version: 5.13.2
 - commons-logging-version: 1.3.5
 - commons-dbcp2-version: 2.13.0
+- commons-codec-version: 1.18.0
 - maven-compiler-plugin: 3.14.0
 - maven-bundle-plugin: 6.0.0
 - maven-surefire-plugin: 3.5.3
@@ -36,6 +38,8 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 - ojb-camel-common-version: [4.0.0,)
 - ojb-valcour-common-version: [3.0.0,)
 - ojb-resources-common-version: [3.0.0,)
+- h2-mock-database-version: [5.0.0,)
+- ojb-fedquery-common-version: [5.0.0,)
 
 
 # Step 1: Update the pom.xml
