@@ -19,7 +19,7 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 - maven-compiler-plugin: 3.14.0
 - maven-bundle-plugin: 6.0.0
 - maven-surefire-plugin: 3.5.3
-- slf4j-version: 2.24.3
+- slf4j-version: 2.0.17
 - commons.lang3.version: 3.17.0
 - commons.text.version: 1.13.1
 - commons-io-version: 2.19.0
