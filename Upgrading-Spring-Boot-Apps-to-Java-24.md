@@ -179,6 +179,25 @@ Below will have some project specific changes that have to get made, if the erro
 
 Otherwise, if the Maven Install is successful, the project should then be good for the time being!
 
+# Step 4: Push Docker Image
+
+Modifications must be made to the Dockerfile and yaml file before building a Docker image:
+- In Dockerfile: Change `FROM ojbc/java8-server-base` to `FROM eclipse-temurin:24.0.2_12-jre-alpine-3.22`
+- In yaml file: For the configurations with the corresponding component name, change 
+```
+build: ./[component-name]
+```
+to
+```
+build: 
+      context: ./[component-name]
+      dockerfile: Dockerfile
+      platforms:
+          - linux/amd64/v2
+```
+
+Then, you may build and push the Docker image
+
 # Additional Dependency Specific Steps
 
 ## httpclient5
