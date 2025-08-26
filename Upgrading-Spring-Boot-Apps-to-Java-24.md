@@ -5,7 +5,7 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 # Current Version Numbers for Dependencies
 
 - spring-boot-version: 3.5.3
-- spring-web: 6.2.8
+- spring-framework: 6.2.10
 - java-version: 24
 - h2database-version: 2.3.232
 - mysql-connector-version: 9.3.0
@@ -34,6 +34,7 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 - xmlunit.version: 2.10.3
 - jakarta.mail.version: 2.0.1
 - joda.time.version: 2.14.0
+- angus-mail: 2.0.4
 - ojb-common-version: [6.0.0,)
 - ojb-camel-common-version: [4.0.0,)
 - ojb-valcour-common-version: [3.0.0,)
