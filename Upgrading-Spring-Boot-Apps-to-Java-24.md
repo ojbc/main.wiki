@@ -4,7 +4,7 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 
 # Current Version Numbers for Dependencies
 
-- spring-boot-version: 3.5.3
+- spring-boot-version: 3.5.5
 - spring-framework: 6.2.10
 - java-version: 24
 - h2database-version: 2.3.232
