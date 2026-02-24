@@ -10,7 +10,7 @@ mvn -version
 ```
 If they return a version number, they are installed. Otherwise, you will need to install them.
 
-# 2. Open a command prompt and navigate to the *shared* folder of the where OJBC *main* repository is pulled to.
+# 2. Open a command prompt and navigate to the *shared* folder of where the OJBC *main* repository is pulled to.
 
 This is typically the following command:
 
