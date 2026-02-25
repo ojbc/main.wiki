@@ -4,12 +4,12 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 
 # Current Version Numbers for Dependencies
 
-- spring-boot-version: 3.5.5
-- spring-framework: 6.2.10
+- spring-boot-version: 3.5.9
+- spring-framework: 7.0.3
 - java-version: 24
 - h2database-version: 2.3.232
 - mysql-connector-version: 9.3.0
-- log4j-version: 2.25.0
+- log4j-version: 2.25.3
 - junit-jupiter-engine-version: 5.13.2
 - junit-vintage-engine-version: 5.13.2
 - junit-platform-launcher-version: 5.13.2
@@ -26,8 +26,8 @@ Below are the steps outlined to upgrade a Spring Boot application to Java 24.
 - xmlunit-version: 2.10.3
 - wss4j-version: 4.0.0
 - apache-commons-codec-version: 1.18.0
-- camel-version: 4.12.0
-- cxf-version: 4.1.2
+- camel-version: 4.17.0
+- cxf-version: 4.1.4
 - dom4j-version: 2.2.0
 - httpcomponents.version: 5.5
 - saxon-version: 12.7
